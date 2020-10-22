@@ -321,8 +321,8 @@ Contains interfaces that you can access when you add the ToolsAPI unit to your p
 | [IOTAStreamModifyTime](IOTAStreamModifyTime) | interface([IInterface](IInterface)) | 
 | [IOTAStrings](IOTAStrings) | interface([IInterface](IInterface)) | 
 | [IOTASyncEditNotifier](IOTASyncEditNotifier) | interface([IInterface](IInterface)) | 
-| [IOTASyncEditPoint](IOTASyncEditPoint) | interface([IOTASyncEditPoint100](IOTASyncEditPoint100)) | 
 | [IOTASyncEditPoint100](IOTASyncEditPoint100) | interface([IInterface](IInterface)) | 
+| [IOTASyncEditPoint](IOTASyncEditPoint) | interface([IOTASyncEditPoint100](IOTASyncEditPoint100)) | 
 | [IOTASyncEditPoints](IOTASyncEditPoints) | interface([IInterface](IInterface)) | 
 | [IOTATabOrderable](IOTATabOrderable) | interface([IInterface](IInterface)) | 
 | [IOTAThread50](IOTAThread50) | interface([IUnknown](IInterface)) | 
