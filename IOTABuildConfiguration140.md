@@ -11,4 +11,17 @@ files:
       CommonOptionStrs.pas: names for general project options shared between Delphi and C++
       CppCommonOptionStrs.pas: names for general C++ project options
 
---- TO BE COMPLETED ---
+IOTABuildConfiguration140 methods and properties.
+
+***
+
+Up to Parent: [IUnknown](IInterface)
+
+| Method | Description |
+| ------------- | ------------- |
+| SAMPLE | Sample description. |
+
+
+| Property | Description |
+| ------------- | ------------- |
+| SAMPLE | Calls SAMPLE.|
