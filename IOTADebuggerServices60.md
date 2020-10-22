@@ -21,7 +21,7 @@ Up to Parent: [IUnknown](IUnknown)
 | NewAddressBreakpoint | Creates a new Address breakpoint, will create a source BP if the address given is on a line boundary. |
 | NewModuleBreakpoint | Creates a new Module load Breakpoint. Deprecated: Use new overloaded version that takes only a ModuleName. Use overloaded NewModuleBreakpoint. |
 | NewSourceBreakpoint | Creates a new Source Breakpoint. |
-| RemoveNotifier | Removes the index'd IOTADebuggerNotifier. |
+| RemoveNotifier | Removes the index'd [IOTADebuggerNotifier](IOTADebuggerNotifier). |
 | SetCurrentProcess | Sets the current process. |
 
 | Property | Description |
