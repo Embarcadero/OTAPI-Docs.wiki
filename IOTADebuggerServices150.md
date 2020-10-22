@@ -1,8 +1,8 @@
-IOTADebuggerServices150 methods and properties
+IOTADebuggerServices150 methods and properties.
 
 ***
 
-Up to Parent: [IOTADebuggerServices150](IOTADebuggerServices120)
+Up to Parent: [IOTADebuggerServices120](IOTADebuggerServices120)
 
 | Method | Description |
 | ------------- | ------------- |
