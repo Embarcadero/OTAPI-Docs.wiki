@@ -1,4 +1,9 @@
-The Open Tools API consists of the following units:
+The Open Tools API consists of the following units and can be accessed by adding the designide to the 
+
+- requires clause of your package
+- uses clause of your DLL
+
+The units are: 
 
 * [ActionEditors](ActionEditors)
 * [BCCStrs](BCCStrs)
