@@ -13,7 +13,7 @@ Up to Parent: [IUnknown](IInterface)
 | DialogClosed | Called when the user closes the Options dialog that contains this page. The "Accepted" parameter is True if the user clicked OK, or False if the user clicked Cancel. |
 | ValidateContents | Called before the dialog is closed. Allows you to validate the input on your option page.  If there is invalid input, you should display an error message and return False.  Return True if there are no errors. |
 | GetHelpContext | Return the Help Context for this options page. | 
-| IncludeInIDEInsight | Indicates whether or not this page will be automatically included in IDE Insight.  If True, it will be included in the "Preferences" node like all built-in pages from the Tools | Options dialog.  It is recommended that you return True. |
+| IncludeInIDEInsight | Indicates whether or not this page will be automatically included in IDE Insight.  If True, it will be included in the "Preferences" node like all built-in pages from the Tools \| Options dialog.  It is recommended that you return True. |
 
 | Property | Description |
 | ------------- | ------------- |
