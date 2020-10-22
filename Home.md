@@ -1,7 +1,7 @@
-The Open Tools API consists of the following units and can be accessed by adding the designide to the 
+The Open Tools API consists of the following units and can be accessed by adding the designide package to the 
 
-- requires clause of your package
-- uses clause of your DLL
+- requires clause of your package, 
+- or any of the following units to the uses clause of your DLL project or any of its units, and adding the designide package to be linked into your project.
 
 The units are: 
 
