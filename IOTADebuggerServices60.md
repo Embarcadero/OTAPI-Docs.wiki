@@ -6,7 +6,7 @@ Up to Parent: [IUnknown](IUnknown)
 
 | Method | Description |
 | ------------- | ------------- |
-| AddNotifier | Adds an IOTADebuggerNotifier. |
+| AddNotifier | Adds an [IOTADebuggerNotifier](IOTADebuggerNotifier). |
 | AttachProcess | Attaches to an existing process. |
 | CreateProcess | Creates a new process. |
 | EnumerateRunningProcesses | Enumerates all the current running processes on the local machine or remote machine. |
