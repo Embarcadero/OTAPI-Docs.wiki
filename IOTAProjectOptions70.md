@@ -6,7 +6,7 @@ Up to Parent: [IOTAProjectOptions40](IOTAProjectOptions40)
 
 | Method | Description |
 | ------------- | ------------- |
-| GetModifiedState | Get the modified state of the project options | 
+| GetModifiedState | Get the modified state of the project options. | 
 | SetModifiedState | Set the modified state of the project options. |
 
 | Property | Description |
