@@ -1,3 +1,12 @@
+```
+WORK IN PROGRESS.
+Most links are empty.
+Please feel free to add or modify details.
+```
+Look at [IOTANotifier](https://github.com/Embarcadero/OTAPI-Docs/wiki/IOTANotifier) and [IOTADebuggerServices150](https://github.com/Embarcadero/OTAPI-Docs/wiki/IOTADebuggerServices150) for inspiration on how to add methods and properties.
+***
+
+
 The Open Tools API consists of the following units and can be accessed by adding the designide package to the 
 
 - requires clause of your package, 
