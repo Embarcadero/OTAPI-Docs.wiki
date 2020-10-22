@@ -1,5 +1,3 @@
-## IInterface
-***
 Note: IUnknown is an alias to IInterface.
 
 | Method | Description |
