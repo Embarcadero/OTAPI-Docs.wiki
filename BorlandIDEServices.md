@@ -4,12 +4,18 @@ For example,
 
 ```
 var
-  LDebuggerServices: [IOTADebuggerServices](IOTADebuggerServices);
+  LDebuggerServices: IOTADebuggerServices;
 ```
 
 ```
-if Supports(BorlandIDEServices, [IOTADebuggerServices](IOTADebuggerServices), LDebuggerServices) then
+if Supports(BorlandIDEServices, IOTADebuggerServices, LDebuggerServices) then
   begin
     // do something with LDebuggerServices here...
   end;
 ```
+
+
+***
+
+References
+1. [IOTADebuggerServices](IOTADebuggerServices)
