@@ -1,4 +1,4 @@
-| Method name  | Description |
+| Method | Description |
 | ------------- | ------------- |
 | AfterSave | This procedure is called immediately after the item is successfully saved. This is not called for IOTAWizard. |
 | BeforeSave | This function is called immediately before the item is saved. This is not called for IOTAWizard. |
