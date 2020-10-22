@@ -23,7 +23,7 @@ INTACustomEditorView | IInterface|
 INTACustomEditorView150 | interface(INTACustomEditorView)| 
 INTACustomEditorViewState | IInterface| 
 INTACustomEditorViewStatusPanel | IInterface| 
-INTACustomizeToolbarNotifier | interface(IOTANotifier)| 
+INTACustomizeToolbarNotifier | interface([IOTANotifier](IOTANotifier-methods))| 
 INTACustomizeToolbarNotifier190 | interface(INTACustomizeToolbarNotifier)| 
 INTAEditorServices | interface(IUnknown)| 
 INTAEditorViewServices | IInterface| 
