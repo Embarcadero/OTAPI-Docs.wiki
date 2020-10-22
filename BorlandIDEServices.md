@@ -4,11 +4,11 @@ For example,
 
 ```
 var
-  LDebuggerServices: IOTADebuggerServices;
+  LDebuggerServices: [IOTADebuggerServices](IOTADebuggerServices);
 ```
 
 ```
-if Supports(BorlandIDEServices, IOTADebuggerServices, LDebuggerServices) then
+if Supports(BorlandIDEServices, [IOTADebuggerServices](IOTADebuggerServices), LDebuggerServices) then
   begin
     // do something with LDebuggerServices here...
   end;
