@@ -6,7 +6,7 @@ Up to Parent: [IUnknown](IInterface)
 
 | Method | Description |
 | ------------- | ------------- |
-| GetArea | Indicates where this option page should appear in the treeview in the Tools | Options dialog. If this function returns an empty string, this page will appear under the Third Party area.  It is strongly suggested that you return an empty string from this function. |
+| GetArea | Indicates where this option page should appear in the treeview in the Tools \| Options dialog. If this function returns an empty string, this page will appear under the Third Party area.  It is strongly suggested that you return an empty string from this function. |
 | GetCaption | Indicates the name of the node that should appear in the treeview in the Tools \| Options dialog.  This node will appear under the node specified by "GetArea".  To nest multiple levels below the Area, include a dot in the Caption.  For instance if you return a blank string from GetArea and you return "MyAddin.MyOptions" from GetCaption, your options page will appear as follows in the treeview:<br> Third Party<br>\|--MyAddin<br>      "   " \|--MyOptions |
 | GetFrameClass | Returns the class of the frame that you want embedded in this options page. |
 | FrameCreated | Called when the instance of the specified frame class is created. |
