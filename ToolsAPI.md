@@ -10,351 +10,349 @@ Contains interfaces that you can access when you add the ToolsAPI unit to your p
 ## Interfaces
 | Interface name  | Inherits from |
 | ------------- | ------------- |
-IBorlandIDEServices70 | IInterface| 
-IBorlandIDEServices | interface(IBorlandIDEServices70)| 
-INTAAddInOptions | interface(IUnknown)| 
-INTAComponent | interface(IUnknown)| 
-INTACustomDockableForm | interface(IUnknown)| 
-INTACustomDrawCodeInsightViewer | interface(IUnknown)| 
-INTACustomDrawMessage | interface(IOTACustomMessage)| 
-INTACustomEditorSubView | IInterface| 
-INTACustomEditorSubView190 | interface(INTACustomEditorSubView)| 
-INTACustomEditorView | IInterface| 
-INTACustomEditorView150 | interface(INTACustomEditorView)| 
-INTACustomEditorViewState | IInterface| 
-INTACustomEditorViewStatusPanel | IInterface| 
-INTACustomizeToolbarNotifier | interface([IOTANotifier](IOTANotifier))| 
-INTACustomizeToolbarNotifier190 | interface(INTACustomizeToolbarNotifier)| 
-INTAEditorServices | interface(IUnknown)| 
-INTAEditorViewServices | IInterface| 
-INTAEditServicesNotifier | interface([IOTANotifier](IOTANotifier))| 
-INTAEditViewNotifier | interface([IOTANotifier](IOTANotifier))| 
-INTAEditWindow | interface(IUnknown)| 
-INTAEnvironmentOptionsServices | interface(IUnknown)| 
-INTAFormEditor | interface(IUnknown)| 
-INTAIDEInsightItem | interface| 
-INTAIDEInsightService180 | interface| 
-INTAIDEInsightService | interface(INTAIDEInsightService180)| 
-INTAIDEThemingServicesNotifier | interface([IOTANotifier](IOTANotifier))| 
-INTAMessageNotifier | interface(IOTAMessageNotifier)| 
-INTAPersonalityDevelopers | IInterface| 
-INTAProcess150 | interface| 
-INTAProcess | interface(INTAProcess150)| 
-INTAProjectMenuCreatorNotifier | interface([IOTANotifier](IOTANotifier))| 
-INTAReadToolbarNotifier | interface([IOTANotifier](IOTANotifier))| 
-INTAServices | interface(INTAServices120)| 
-INTAServices40 | interface(IUnknown)| 
-INTAServices70 | interface(INTAServices40)| 
-INTAServices90 | interface(INTAServices70)| 
-INTAServices120 | interface(INTAServices90)| 
-INTAStrings | interface(IOTAStrings)| 
-INTAThread | interface| 
-INTAToDoItem | interface(IUnknown)| 
-INTAToolbarStreamNotifier | interface([IOTANotifier](IOTANotifier))| 
-INTAToolbarStreamNotifier190 | interface(INTAToolbarStreamNotifier)| 
-INTAWriteToolbarNotifier | interface([IOTANotifier](IOTANotifier))| 
-IOTAAboutBoxServices120 | IInterface| 
-IOTAAboutBoxServices | interface(IOTAAboutBoxServices120)| 
-IOTAActionServices | interface(IUnknown)| 
-IOTAAdditionalFilesModuleCreator | interface(IOTAModuleCreator)| 
-IOTAAdditionalModuleFiles | interface| 
-IOTAAddressBreakpoint | interface(IOTABreakpoint)| 
-IOTAAlignable | interface| 
-IOTAAlignableState | interface| 
-IOTAAsyncCodeInsightManager | interface| 
-IOTABaseCustomDifferenceViewer | interface([IOTANotifier](IOTANotifier))| 
-IOTABreakpoint40 | interface(IUnknown)| 
-IOTABreakpoint50 | interface(IOTABreakpoint40)| 
-IOTABreakpoint80 | interface(IOTABreakpoint50)| 
-IOTABreakpoint120 | interface(IOTABreakpoint80)| 
-IOTABreakpoint | interface(IOTABreakpoint120)| 
-IOTABreakpointNotifier | interface([IOTANotifier](IOTANotifier))| 
-IOTABufferOptions60 | interface(IUnknown)| 
-IOTABufferOptions70 | interface(IOTABufferOptions60)| 
-IOTABufferOptions | interface(IOTABufferOptions70)| 
-IOTABuildConfiguration140 | interface(IUnknown)| 
-IOTABuildConfiguration150 | interface(IOTABuildConfiguration140)| 
-IOTABuildConfiguration | interface(IOTABuildConfiguration150)| 
-IOTABuildEvent | interface| 
-IOTABuildEventProvider | interface| 
-IOTACodeBrowsePreview | interface(IDispatch)| 
-IOTACodeInsightCustomParameterHighlight | interface(IUnknown)| 
-IOTACodeInsightManager100 | interface(IUnknown)| 
-IOTACodeInsightManager90 | interface(IOTACodeInsightManager100)| 
-IOTACodeInsightManager | interface(IOTACodeInsightManager100)| 
-IOTACodeInsightManagerEnvOptions | interface(IUnknown)| 
-IOTACodeInsightParameterList | interface(IUnknown)| 
-IOTACodeInsightParameterList100 | interface(IOTACodeInsightParameterList)| 
-IOTACodeInsightParamQuery | interface(IUnknown)| 
-IOTACodeInsightSelection | interface| 
-IOTACodeInsightServices60 | interface(IUnknown)| 
-IOTACodeInsightServices270 | interface(IOTACodeInsightServices60)| 
-IOTACodeInsightServices | interface(IOTACodeInsightServices270)| 
-IOTACodeInsightSymbolList | interface(IUnknown)| 
-IOTACodeInsightSymbolList80 | interface(IOTACodeInsightSymbolList)| 
-IOTACodeInsightUIOverride | interface
-IOTACodeInsightViewer90 | interface(IUnknown)| 
-IOTACodeInsightViewer | interface(IOTACodeInsightViewer90)| 
-IOTACompileNotifier | IInterface| 
-IOTACompileServices | IInterface| 
-IOTAComponent | interface(IUnknown)| 
-IOTACreateOrderable | interface| 
-IOTACreator | interface(IUnknown)| 
-IOTACustomDifferenceManager | interface| 
-IOTACustomDifferenceViewer | interface(IOTABaseCustomDifferenceViewer)| 
-IOTACustomEditView | IInterface| 
-IOTACustomMergeManager | interface| 
-IOTACustomMergeViewer | interface(IOTABaseCustomDifferenceViewer)| 
-IOTACustomMessage | interface(IUnknown)| 
-IOTACustomMessage50 | interface(IOTACustomMessage)| 
-IOTACustomMessage100 | interface(IOTACustomMessage50)| 
-IOTACustomOptions | interface(IUnknown)| 
-IOTADebuggerNotifier | interface([IOTANotifier](IOTANotifier))| 
-IOTADebuggerNotifier90 | interface(IOTADebuggerNotifier)| 
-IOTADebuggerNotifier100 | interface(IOTADebuggerNotifier90)| 
-IOTADebuggerNotifier110 | interface(IOTADebuggerNotifier100)| 
-IOTADebuggerServices60 | interface(IUnknown)| 
-IOTADebuggerServices90 | interface(IOTADebuggerServices60)| 
-IOTADebuggerServices120 | interface(IOTADebuggerServices90)| 
-IOTADebuggerServices150 | interface(IOTADebuggerServices120)| 
-IOTADebuggerServices | interface(IOTADebuggerServices150)| 
-IOTADebuggerVisualizer | interface| 
-IOTADebuggerVisualizer250 | interface(IOTADebuggerVisualizer)| 
-IOTADebuggerVisualizerExternalViewer | interface(IOTADebuggerVisualizer)| 
-IOTADebuggerVisualizerExternalViewerUpdater | interface| 
-IOTADebuggerVisualizerValueReplacer | interface(IOTADebuggerVisualizer)| 
-IOTADefaultPreviewTrait | interface| 
-IOTADesignerCommandNotifier | interface([IOTANotifier](IOTANotifier))| 
-IOTADesignerCommandServices | IInterface| 
-IOTAEditActions60 | interface(IUnknown)| 
-IOTAEditActions100 | interface(IOTAEditActions60)| 
-IOTAEditActions | interface(IOTAEditActions100)| 
-IOTAEditBlock90 | interface(IUnknown)| 
-IOTAEditBlock | interface(IOTAEditBlock90)| 
-IOTAEditBuffer60 | interface(IOTASourceEditor)| 
-IOTAEditBuffer | interface(IOTAEditBuffer60)| 
-IOTAEditBufferIterator | interface(IUnknown)| 
-IOTAEditLineNotifier | interface([IOTANotifier](IOTANotifier))| 
-IOTAEditLineTracker | interface(IUnknown)| 
-IOTAEditOptions60 | interface(IUnknown)| 
-IOTAEditOptions | interface(IOTAEditOptions60)| 
-IOTAEditor | interface(IUnknown)| 
-IOTAEditorColorSpeedSetting | interface([IOTANotifier](IOTANotifier))| 
-IOTAEditorContent | IInterface| 
-IOTAEditorExplorerPersonalityTrait | interface([IOTANotifier](IOTANotifier))| 
-IOTAEditorNotifier | interface([IOTANotifier](IOTANotifier))| 
-IOTAEditorServices60 | interface(IUnknown)| 
-IOTAEditorServices70 | interface(IOTAEditorServices60)| 
-IOTAEditorServices80 | interface(IOTAEditorServices70)| 
-IOTAEditorServices | interface(IOTAEditorServices80)| 
-IOTAEditorViewServices140 | IInterface| 
-IOTAEditorViewServices | interface(IOTAEditorViewServices140)| 
-IOTAEditPosition | interface(IUnknown)| 
-IOTAEditReader | interface(IUnknown)| 
-IOTAEditView40 | IInterface| 
-IOTAEditView140 | interface(IOTAEditView40)| 
-IOTAEditView145 | interface(IOTAEditView140)| 
-IOTAEditView220 | interface(IOTAEditView145)| 
-IOTAEditView | interface(IOTAEditView220)| 
-IOTAEditWriter | interface(IUnknown)| 
-IOTAElideActions120 | interface(IUnknown)| 
-IOTAElideActions150 | interface(IOTAElideActions120)| 
-IOTAElideActions | interface(IOTAElideActions150)| 
-IOTAElisionPreview | interface| 
-IOTAEnvironmentOptions140 | interface(IOTAOptions)| 
-IOTAEnvironmentOptions | interface(IOTAEnvironmentOptions140)| 
-IOTAFile | interface(IUnknown)| 
-IOTAFileFilter | IInterface| 
-IOTAFileFilterByName | interface(IOTAFileFilter)| 
-IOTAFileFilterServices | IInterface| 
-IOTAFileFilterWithCheckEncode | interface(IOTAFileFilter)| 
-IOTAFileSystem | IInterface| 
-IOTAFileSystem80 | interface(IOTAFileSystem)| 
-IOTAFormEditor | interface(IOTAEditor)| 
-IOTAFormNotifier | interface([IOTANotifier](IOTANotifier))| 
-IOTAFormWizard | interface(IOTARepositoryWizard)| 
-IOTAFormWizard100 | interface(IOTAFormWizard)| 
-IOTAGalleryCategory | interface| 
-IOTAGalleryCategoryManager | interface| 
-IOTAGetItService220 | interface| 
-IOTAGetItService230 | interface(IOTAGetItService220)| 
-IOTAGetItService | interface(IOTAGetItService230)| 
-IOTAHelpInsight | interface(IDispatch)| 
-IOTAHelpServices | interface(IDispatch)| 
-IOTAHelpTrait | interface(IDispatch)| 
-IOTAHighlighter | interface([IOTANotifier](IOTANotifier))| 
-IOTAHighlighterPreview | interface| 
-IOTAHighlightServices | interface| 
-IOTAHistoryItem | interface([IOTANotifier](IOTANotifier))| 
-IOTAHistoryServices | IInterface| 
-IOTAIDEInsightCategory | interface| 
-IOTAIDEInsightNotifier | interface| 
-IOTAIDEInsightNotifier150 | interface| 
-IOTAIDEInsightService | interface| 
-IOTAIDENotifier | interface([IOTANotifier](IOTANotifier))| 
-IOTAIDENotifier50 | interface(IOTAIDENotifier)| 
-IOTAIDENotifier80 | interface(IOTAIDENotifier50)| 
-IOTAIDEThemingServices250 | IInterface| 
-IOTAIDEThemingServices260 | interface(IOTAIDEThemingServices250)| 
-IOTAIDEThemingServices | interface(IOTAIDEThemingServices260)| 
-IOTAInsertWideChar | interface(IUnknown)| 
-IOTAKeyBindingServices | interface(IUnknown)| 
-IOTAKeyboardBinding | interface([IOTANotifier](IOTANotifier))| 
-IOTAKeyboardDiagnostics | interface(IUnknown)| 
-IOTAKeyboardServices | interface(IUnknown)| 
-IOTAKeyContext | interface(IUnknown)| 
-IOTALocalMenu | interface([IOTANotifier](IOTANotifier))| 
-IOTAMenuContext | IInterface| 
-IOTAMenuWizard | interface(IOTAWizard)| 
-IOTAMessageGroup | interface(IOTAMessageGroup90)| 
-IOTAMessageGroup80 | interface(IUnknown)| 
-IOTAMessageGroup90 | interface(IOTAMessageGroup80)| 
-IOTAMessageNotifier | interface([IOTANotifier](IOTANotifier))| 
-IOTAMessageServices40 | interface(IUnknown)| 
-IOTAMessageServices50 | interface(IOTAMessageServices40)| 
-IOTAMessageServices60 | interface(IOTAMessageServices50)| 
-IOTAMessageServices70 | interface(IOTAMessageServices60)| 
-IOTAMessageServices80 | interface(IOTAMessageServices70)| 
-IOTAMessageServices | interface(IOTAMessageServices80)| 
-IOTAModule140 | interface(IOTAModule70)| 
-IOTAModule | interface(IOTAModule140)| 
-IOTAModule40 | interface(IUnknown)| 
-IOTAModule50 | interface(IOTAModule40)| 
-IOTAModule70 | interface(IOTAModule50)| 
-IOTAModuleCleanup | interface| 
-IOTAModuleCreator | interface(IOTACreator)| 
-IOTAModuleData | interface| 
-IOTAModuleErrors | IInterface| 
-IOTAModuleInfo50 | interface(IUnknown)| 
-IOTAModuleInfo160 | interface(IOTAModuleInfo50)| 
-IOTAModuleInfo | interface(IOTAModuleInfo160)| 
-IOTAModuleNotifier | interface([IOTANotifier](IOTANotifier))| 
-IOTAModuleNotifier80 | interface(IOTAModuleNotifier)| 
-IOTAModuleNotifier90 | interface(IOTAModuleNotifier80)| 
-IOTAModuleRegions | IInterface| 
-IOTAModuleServices70 | interface(IUnknown)| 
-IOTAModuleServices | interface(IOTAModuleServices70)| 
-[IOTANotifier](IOTANotifier) | interface(IUnknown)| 
-IOTAOptions | interface(IUnknown)| 
-IOTAPackageInfo | interface(IUnknown)| 
-IOTAPackageServices140 | interface(IUnknown)| 
-IOTAPackageServices210 | interface(IOTAPackageServices140)| 
-IOTAPackageServices | interface(IOTAPackageServices210)| 
-IOTAPerformanceTimer | IInterface| 
-IOTAPersonalityHelpTrait | interface(IDispatch)| 
-IOTAPersonalityServices100 | IInterface| 
-IOTAPersonalityServices140 | interface(IOTAPersonalityServices100)| 
-IOTAPersonalityServices | interface(IOTAPersonalityServices140)| 
-IOTAPrimaryCodeInsightManager | interface(IDispatch)| 
-IOTAProcess60 | interface(IUnknown)| 
-IOTAProcess70 | interface(IOTAProcess60)| 
-IOTAProcess90 | interface(IOTAProcess70)| 
-IOTAProcess150 | interface(IOTAProcess90)| 
-IOTAProcess | interface(IOTAProcess150)| 
-IOTAProcessModNotifier | interface([IOTANotifier](IOTANotifier))| 
-IOTAProcessModule80 | interface(IUnknown)| 
-IOTAProcessModule90 | interface(IOTAProcessModule80)| 
-IOTAProcessModule110 | interface(IOTAProcessModule90)| 
-IOTAProcessModule | interface(IOTAProcessModule110)| 
-IOTAProcessNotifier | interface([IOTANotifier](IOTANotifier))| 
-IOTAProcessNotifier90 | interface(IOTAProcessNotifier)| 
-IOTAProject40 | interface(IOTAModule)| 
-IOTAProject70 | interface(IOTAProject40)| 
-IOTAProject90 | interface(IOTAProject70)| 
-IOTAProject100 | interface(IOTAProject90)| 
-IOTAProject120 | interface(IOTAProject100)| 
-IOTAProject140 | interface(IOTAProject120)| 
-IOTAProject150 | interface(IOTAProject140)| 
-IOTAProject160 | interface(IOTAProject150)| 
-IOTAProject | interface(IOTAProject160)| 
-IOTAProjectBuilder40 | interface(IUnknown)| 
-IOTAProjectBuilder140 | interface(IOTAProjectBuilder40)| 
-IOTAProjectBuilder | interface(IOTAProjectBuilder140)| 
-IOTAProjectCompileNotifier | interface| 
-IOTAProjectCreator | interface(IOTACreator)| 
-IOTAProjectCreator50 | interface(IOTAProjectCreator)| 
-IOTAProjectCreator80 | interface(IOTAProjectCreator50)| 
-IOTAProjectCreator160 | interface(IOTAProjectCreator80)| 
-IOTAProjectCreator190 | interface(IOTAProjectCreator160)| 
-IOTAProjectCurrentFolder | interface| 
-IOTAProjectDependenciesList | IInterface| 
-IOTAProjectFileStorage | IInterface| 
-IOTAProjectFileStorageNotifier | IInterface| 
-IOTAProjectGroup160 | interface(IOTAModule)| 
-IOTAProjectGroup | interface(IOTAProjectGroup160)| 
-IOTAProjectGroupCreator | interface(IOTACreator)| 
-IOTAProjectGroupProjectDependencies | IInterface| 
-IOTAProjectManager | IInterface| 
-IOTAProjectManagerMenu | interface(IOTALocalMenu)| 
-IOTAProjectMenuContext | interface(IOTAMenuContext)| 
-IOTAProjectMenuItemCreatorNotifier | interface([IOTANotifier](IOTANotifier))| 
-IOTAProjectNotifier | interface(IOTAModuleNotifier)| 
-IOTAProjectOptions40 | interface(IOTAOptions)| 
-IOTAProjectOptions70 | interface(IOTAProjectOptions40)| 
-IOTAProjectOptions | interface(IOTAProjectOptions70)| 
-IOTAProjectOptionsConfigurations140 | interface(IUnknown)| 
-IOTAProjectOptionsConfigurations230 | interface(IOTAProjectOptionsConfigurations140)| 
-IOTAProjectOptionsConfigurations | interface(IOTAProjectOptionsConfigurations230)| 
-IOTAProjectResource | interface(IOTAEditor)| 
-IOTAProjectUnitScopes | interface| 
-IOTAProjectWizard | interface(IOTARepositoryWizard)| 
-IOTAProjectWizard100 | interface(IOTAProjectWizard)| 
-IOTARecord | interface(IUnknown)| 
-IOTAReplaceOptions | interface(IOTASearchOptions)| 
-IOTARepositoryWizard | interface(IOTAWizard)| 
-IOTARepositoryWizard60 | interface(IOTARepositoryWizard)| 
-IOTARepositoryWizard80 | interface(IOTARepositoryWizard60)| 
-IOTARepositoryWizard160 | interface(IOTARepositoryWizard80)| 
-IOTARepositoryWizard190 | interface(IOTARepositoryWizard160)| 
-IOTARepositoryWizard260 | interface(IOTARepositoryWizard190)| 
-IOTAResourceEntry | interface(IUnknown)| 
-IOTAScaleable | interface| 
-IOTASearchOptions | interface(IUnknown)| 
-IOTAServices50 | interface(IUnknown)| 
-IOTAServices60 | interface(IOTAServices50)| 
-IOTAServices70 | interface(IOTAServices60)| 
-IOTAServices100 | interface(IOTAServices70)| 
-IOTAServices110 | interface(IOTAServices100)| 
-IOTAServices140 | interface(IOTAServices110)| 
-IOTAServices160 | interface(IOTAServices140)| 
-IOTAServices | interface(IOTAServices160)| 
-IOTASourceBreakpoint | interface(IOTABreakpoint)| 
-IOTASourceEditor70 | interface(IOTAEditor)| 
-IOTASourceEditor180 | interface(IOTASourceEditor70)| 
-IOTASourceEditor | interface(IOTASourceEditor180)| 
-IOTASpeedSetting | interface([IOTANotifier](IOTANotifier))| 
-IOTASplashScreenServices | IInterface| 
-IOTAStreamModifyTime | IInterface| 
-IOTAStrings | IInterface| 
-IOTASyncEditNotifier | interface| 
-IOTASyncEditPoint | interface(IOTASyncEditPoint100)| 
-IOTASyncEditPoint100 | interface| 
-IOTASyncEditPoints | interface| 
-IOTATabOrderable | interface| 
-IOTAThread50 | interface(IUnknown)| 
-IOTAThread60 | interface(IOTAThread50)| 
-IOTAThread70 | interface(IOTAThread60)| 
-IOTAThread90 | interface(IOTAThread70)| 
-IOTAThread110 | interface(IOTAThread90)| 
-IOTAThread120 | interface(IOTAThread110)| 
-IOTAThread140 | interface(IOTAThread120)| 
-IOTAThread150 | interface(IOTAThread140)| 
-IOTAThread | interface(IOTAThread150)| 
-IOTAThreadNotifier | interface([IOTANotifier](IOTANotifier))| 
-IOTAThreadNotifier160 | interface(IOTAThreadNotifier)| 
-IOTATimerServices | IInterface| 
-IOTAToDoManager | interface(IUnknown)| 
-IOTAToDoServices | interface(IUnknown)| 
-IOTAToolsFilter60 | interface(IUnknown)| 
-IOTAToolsFilter | interface(IOTAToolsFilter60)| 
-IOTAToolsFilterNotifier | interface([IOTANotifier](IOTANotifier))| 
-IOTATransactionItem | interface| 
-IOTATypeLibEditor | interface(IOTAEditor)| 
-IOTATypeLibModule | interface(IOTAModule)| 
-IOTATypeLibrary | interface| 
-IOTAVersionControlNotifier | interface([IOTANotifier](IOTANotifier))| 
-IOTAVersionControlNotifier150 | interface(IOTAVersionControlNotifier)| 
-IOTAVersionControlServices | IInterface| 
-IOTAWizard | interface([IOTANotifier](IOTANotifier))| 
-IOTAWizardServices | interface(IUnknown)| 
+| [INTAAddInOptions](INTAAddInOptions) | interface([IUnknown](IUnknown)) | 
+| [INTAComponent](INTAComponent) | interface([IUnknown](IUnknown)) | 
+| [INTACustomDockableForm](INTACustomDockableForm) | interface([IUnknown](IUnknown)) | 
+| [INTACustomDrawCodeInsightViewer](INTACustomDrawCodeInsightViewer) | interface([IUnknown](IUnknown)) | 
+| [INTACustomDrawMessage](INTACustomDrawMessage) | interface([IOTACustomMessage](IOTACustomMessage)) | 
+| [INTACustomEditorSubView](INTACustomEditorSubView) | interface([IInterface](IInterface)) | 
+| [INTACustomEditorSubView190](INTACustomEditorSubView190) | interface([INTACustomEditorSubView](INTACustomEditorSubView)) | 
+| [INTACustomEditorView](INTACustomEditorView) | interface([IInterface](IInterface)) | 
+| [INTACustomEditorView150](INTACustomEditorView150) | interface([INTACustomEditorView](INTACustomEditorView)) | 
+| [INTACustomEditorViewState](INTACustomEditorViewState) | interface([IInterface](IInterface)) | 
+| [INTACustomEditorViewStatusPanel](INTACustomEditorViewStatusPanel) | interface([IInterface](IInterface)) | 
+| [INTACustomizeToolbarNotifier](INTACustomizeToolbarNotifier) | interface([IOTANotifier](IOTANotifier)) | 
+| [INTACustomizeToolbarNotifier190](INTACustomizeToolbarNotifier190) | interface([INTACustomizeToolbarNotifier](INTACustomizeToolbarNotifier)) | 
+| [INTAEditorServices](INTAEditorServices) | interface([IUnknown](IUnknown)) | 
+| [INTAEditorViewServices](INTAEditorViewServices) | interface([IInterface](IInterface)) | 
+| [INTAEditServicesNotifier](INTAEditServicesNotifier) | interface([IOTANotifier](IOTANotifier)) | 
+| [INTAEditViewNotifier](INTAEditViewNotifier) | interface([IOTANotifier](IOTANotifier)) | 
+| [INTAEditWindow](INTAEditWindow) | interface([IUnknown](IUnknown)) | 
+| [INTAEnvironmentOptionsServices](INTAEnvironmentOptionsServices) | interface([IUnknown](IUnknown)) | 
+| [INTAFormEditor](INTAFormEditor) | interface([IUnknown](IUnknown)) | 
+| [INTAIDEInsightItem](INTAIDEInsightItem) | interface([IInterface](IInterface)) | 
+| [INTAIDEInsightService180](INTAIDEInsightService180) | interface([IInterface](IInterface)) | 
+| [INTAIDEInsightService](INTAIDEInsightService) | interface([INTAIDEInsightService180](INTAIDEInsightService180)) | 
+| [INTAIDEThemingServicesNotifier](INTAIDEThemingServicesNotifier) | interface([IOTANotifier](IOTANotifier)) | 
+| [INTAMessageNotifier](INTAMessageNotifier) | interface([IOTAMessageNotifier](IOTAMessageNotifier)) | 
+| [INTAPersonalityDevelopers](INTAPersonalityDevelopers) | interface([IInterface](IInterface)) | 
+| [INTAProcess150](INTAProcess150) | interface([IInterface](IInterface)) | 
+| [INTAProcess](INTAProcess) | interface([INTAProcess150](INTAProcess150)) | 
+| [INTAProjectMenuCreatorNotifier](INTAProjectMenuCreatorNotifier) | interface([IOTANotifier](IOTANotifier)) | 
+| [INTAReadToolbarNotifier](INTAReadToolbarNotifier) | interface([IOTANotifier](IOTANotifier)) | 
+| [INTAServices](INTAServices) | interface([INTAServices120](INTAServices120)) | 
+| [INTAServices40](INTAServices40) | interface([IUnknown](IUnknown)) | 
+| [INTAServices70](INTAServices70) | interface([INTAServices40](INTAServices40)) | 
+| [INTAServices90](INTAServices90) | interface([INTAServices70](INTAServices70)) | 
+| [INTAServices120](INTAServices120) | interface([INTAServices90](INTAServices90)) | 
+| [INTAStrings](INTAStrings) | interface([IOTAStrings](IOTAStrings)) | 
+| [INTAThread](INTAThread) | interface([IInterface](IInterface)) | 
+| [INTAToDoItem](INTAToDoItem) | interface([IUnknown](IUnknown)) | 
+| [INTAToolbarStreamNotifier](INTAToolbarStreamNotifier) | interface([IOTANotifier](IOTANotifier)) | 
+| [INTAToolbarStreamNotifier190](INTAToolbarStreamNotifier190) | interface([INTAToolbarStreamNotifier](INTAToolbarStreamNotifier)) | 
+| [INTAWriteToolbarNotifier](INTAWriteToolbarNotifier) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTAAboutBoxServices120](IOTAAboutBoxServices120) | interface([IInterface](IInterface)) | 
+| [IOTAAboutBoxServices](IOTAAboutBoxServices) | interface([IOTAAboutBoxServices120](IOTAAboutBoxServices120)) | 
+| [IOTAActionServices](IOTAActionServices) | interface([IUnknown](IUnknown)) | 
+| [IOTAAdditionalFilesModuleCreator](IOTAAdditionalFilesModuleCreator) | interface([IOTAModuleCreator](IOTAModuleCreator)) | 
+| [IOTAAdditionalModuleFiles](IOTAAdditionalModuleFiles) | interface([IInterface](IInterface)) | 
+| [IOTAAddressBreakpoint](IOTAAddressBreakpoint) | interface([IOTABreakpoint](IOTABreakpoint)) | 
+| [IOTAAlignable](IOTAAlignable) | interface([IInterface](IInterface))| 
+| [IOTAAlignableState](IOTAAlignableState) | interface([IInterface](IInterface))| 
+| [IOTAAsyncCodeInsightManager](IOTAAsyncCodeInsightManager) | interface([IInterface](IInterface))| 
+| [IOTABaseCustomDifferenceViewer](IOTABaseCustomDifferenceViewer) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTABreakpoint40](IOTABreakpoint40) | interface([IUnknown](IUnknown)) | 
+| [IOTABreakpoint50](IOTABreakpoint50) | interface([IOTABreakpoint40](IOTABreakpoint40)) | 
+| [IOTABreakpoint80](IOTABreakpoint80) | interface([IOTABreakpoint50](IOTABreakpoint50)) | 
+| [IOTABreakpoint120](IOTABreakpoint120) | interface([IOTABreakpoint80](IOTABreakpoint80)) | 
+| [IOTABreakpoint](IOTABreakpoint) | interface([IOTABreakpoint120](IOTABreakpoint120)) | 
+| [IOTABreakpointNotifier](IOTABreakpointNotifier) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTABufferOptions60](IOTABufferOptions60) | interface([IUnknown](IUnknown)) | 
+| [IOTABufferOptions70](IOTABufferOptions70) | interface([IOTABufferOptions60](IOTABufferOptions60)) | 
+| [IOTABufferOptions](IOTABufferOptions) | interface([IOTABufferOptions70](IOTABufferOptions70)) | 
+| [IOTABuildConfiguration140](IOTABuildConfiguration140) | interface([IUnknown](IUnknown)) | 
+| [IOTABuildConfiguration150](IOTABuildConfiguration150) | interface([IOTABuildConfiguration140](IOTABuildConfiguration140)) | 
+| [IOTABuildConfiguration](IOTABuildConfiguration) | interface([IOTABuildConfiguration150](IOTABuildConfiguration150)) | 
+| [IOTABuildEvent](IOTABuildEvent) | interface([IInterface](IInterface)) | 
+| [IOTABuildEventProvider](IOTABuildEventProvider) | interface([IInterface](IInterface)) | 
+| [IOTACodeBrowsePreview](IOTACodeBrowsePreview) | interface([IDispatch](IDispatch)) | 
+| [IOTACodeInsightCustomParameterHighlight](IOTACodeInsightCustomParameterHighlight) | interface([IUnknown](IUnknown)) | 
+| [IOTACodeInsightManager100](IOTACodeInsightManager100) | interface([IUnknown](IUnknown)) | 
+| [IOTACodeInsightManager90](IOTACodeInsightManager90) | interface([IOTACodeInsightManager100](IOTACodeInsightManager100)) | 
+| [IOTACodeInsightManager](IOTACodeInsightManager) | interface([IOTACodeInsightManager100](IOTACodeInsightManager100)) | 
+| [IOTACodeInsightManagerEnvOptions](IOTACodeInsightManagerEnvOptions) | interface([IUnknown](IUnknown)) | 
+| [IOTACodeInsightParameterList](IOTACodeInsightParameterList) | interface([IUnknown](IUnknown)) | 
+| [IOTACodeInsightParameterList100](IOTACodeInsightParameterList100) | interface([IOTACodeInsightParameterList](IOTACodeInsightParameterList)) | 
+| [IOTACodeInsightParamQuery](IOTACodeInsightParamQuery) | interface([IUnknown](IUnknown)) | 
+| [IOTACodeInsightSelection](IOTACodeInsightSelection) | interface([IInterface](IInterface)) | 
+| [IOTACodeInsightServices60](IOTACodeInsightServices60) | interface([IUnknown](IUnknown)) | 
+| [IOTACodeInsightServices270](IOTACodeInsightServices270) | interface([IOTACodeInsightServices60](IOTACodeInsightServices60)) | 
+| [IOTACodeInsightServices](IOTACodeInsightServices) | interface([IOTACodeInsightServices270](IOTACodeInsightServices270)) | 
+| [IOTACodeInsightSymbolList](IOTACodeInsightSymbolList) | interface([IUnknown](IUnknown)) | 
+| [IOTACodeInsightSymbolList80](IOTACodeInsightSymbolList80) | interface([IOTACodeInsightSymbolList](IOTACodeInsightSymbolList)) | 
+| [IOTACodeInsightUIOverride](IOTACodeInsightUIOverride) | interface([IInterface](IInterface)) |
+| [IOTACodeInsightViewer90](IOTACodeInsightViewer90) | interface([IUnknown](IUnknown)) | 
+| [IOTACodeInsightViewer](IOTACodeInsightViewer) | interface([IOTACodeInsightViewer90](IOTACodeInsightViewer90)) | 
+| [IOTACompileNotifier](IOTACompileNotifier) | interface([IInterface](IInterface)) | 
+| [IOTACompileServices](IOTACompileServices) | interface([IInterface](IInterface)) | 
+| [IOTAComponent](IOTAComponent) | interface([IUnknown](IUnknown)) | 
+| [IOTACreateOrderable](IOTACreateOrderable) | interface([IInterface](IInterface)) | 
+| [IOTACreator](IOTACreator) | interface([IUnknown](IUnknown)) | 
+| [IOTACustomDifferenceManager](IOTACustomDifferenceManager) | interface([IInterface](IInterface)) | 
+| [IOTACustomDifferenceViewer](IOTACustomDifferenceViewer) | interface([IOTABaseCustomDifferenceViewer](IOTABaseCustomDifferenceViewer)) | 
+| [IOTACustomEditView](IOTACustomEditView) | interface([IInterface](IInterface)) | 
+| [IOTACustomMergeManager](IOTACustomMergeManager) | interface([IInterface](IInterface)) | 
+| [IOTACustomMergeViewer](IOTACustomMergeViewer) | interface([IOTABaseCustomDifferenceViewer](IOTABaseCustomDifferenceViewer)) | 
+| [IOTACustomMessage](IOTACustomMessage) | interface([IUnknown](IUnknown)) | 
+| [IOTACustomMessage50](IOTACustomMessage50) | interface([IOTACustomMessage](IOTACustomMessage)) | 
+| [IOTACustomMessage100](IOTACustomMessage100) | interface([IOTACustomMessage50](IOTACustomMessage50)) | 
+| [IOTACustomOptions](IOTACustomOptions) | interface([IUnknown](IUnknown)) | 
+| [IOTADebuggerNotifier](IOTADebuggerNotifier) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTADebuggerNotifier90](IOTADebuggerNotifier90) | interface([IOTADebuggerNotifier](IOTADebuggerNotifier)) | 
+| [IOTADebuggerNotifier100](IOTADebuggerNotifier100) | interface([IOTADebuggerNotifier90](IOTADebuggerNotifier90)) | 
+| [IOTADebuggerNotifier110](IOTADebuggerNotifier110) | interface([IOTADebuggerNotifier100](IOTADebuggerNotifier100)) | 
+| [IOTADebuggerServices60](IOTADebuggerServices60) | interface([IUnknown](IUnknown)) | 
+| [IOTADebuggerServices90](IOTADebuggerServices90) | interface([IOTADebuggerServices60](IOTADebuggerServices60)) | 
+| [IOTADebuggerServices120](IOTADebuggerServices120) | interface([IOTADebuggerServices90](IOTADebuggerServices90)) | 
+| [IOTADebuggerServices150](IOTADebuggerServices150) | interface([IOTADebuggerServices120](IOTADebuggerServices120)) | 
+| [IOTADebuggerServices](IOTADebuggerServices) | interface([IOTADebuggerServices150](IOTADebuggerServices150)) | 
+| [IOTADebuggerVisualizer](IOTADebuggerVisualizer) | interface([IInterface](IInterface)) | 
+| [IOTADebuggerVisualizer250](IOTADebuggerVisualizer250) | interface([IOTADebuggerVisualizer](IOTADebuggerVisualizer)) | 
+| [IOTADebuggerVisualizerExternalViewer](IOTADebuggerVisualizerExternalViewer) | interface([IOTADebuggerVisualizer](IOTADebuggerVisualizer)) | 
+| [IOTADebuggerVisualizerExternalViewerUpdater](IOTADebuggerVisualizerExternalViewerUpdater) | interface([IInterface](IInterface)) | 
+| [IOTADebuggerVisualizerValueReplacer](IOTADebuggerVisualizerValueReplacer) | interface([IOTADebuggerVisualizer](IOTADebuggerVisualizer)) | 
+| [IOTADefaultPreviewTrait](IOTADefaultPreviewTrait) | interface([IInterface](IInterface)) | 
+| [IOTADesignerCommandNotifier](IOTADesignerCommandNotifier) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTADesignerCommandServices](IOTADesignerCommandServices) | interface([IInterface](IInterface)) | 
+| [IOTAEditActions60](IOTAEditActions60) | interface([IUnknown](IUnknown)) | 
+| [IOTAEditActions100](IOTAEditActions100) | interface([IOTAEditActions60](IOTAEditActions60)) | 
+| [IOTAEditActions](IOTAEditActions) | interface([IOTAEditActions100](IOTAEditActions100)) | 
+| [IOTAEditBlock90](IOTAEditBlock90) | interface([IUnknown](IUnknown)) | 
+| [IOTAEditBlock](IOTAEditBlock) | interface([IOTAEditBlock90](IOTAEditBlock90)) | 
+| [IOTAEditBuffer60](IOTAEditBuffer60) | interface([IOTASourceEditor](IOTASourceEditor)) | 
+| [IOTAEditBuffer](IOTAEditBuffer) | interface([IOTAEditBuffer60](IOTAEditBuffer60)) | 
+| [IOTAEditBufferIterator](IOTAEditBufferIterator) | interface([IUnknown](IUnknown)) | 
+| [IOTAEditLineNotifier](IOTAEditLineNotifier) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTAEditLineTracker](IOTAEditLineTracker) | interface([IUnknown](IUnknown)) | 
+| [IOTAEditOptions60](IOTAEditOptions60) | interface([IUnknown](IUnknown)) | 
+| [IOTAEditOptions](IOTAEditOptions) | interface([IOTAEditOptions60](IOTAEditOptions60)) | 
+| [IOTAEditor](IOTAEditor) | interface([IUnknown](IUnknown)) | 
+| [IOTAEditorColorSpeedSetting](IOTAEditorColorSpeedSetting) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTAEditorContent](IOTAEditorContent) | interface([IInterface](IInterface)) | 
+| [IOTAEditorExplorerPersonalityTrait](IOTAEditorExplorerPersonalityTrait) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTAEditorNotifier](IOTAEditorNotifier) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTAEditorServices60](IOTAEditorServices60) | interface([IUnknown](IUnknown)) | 
+| [IOTAEditorServices70](IOTAEditorServices70) | interface([IOTAEditorServices60](IOTAEditorServices60)) | 
+| [IOTAEditorServices80](IOTAEditorServices80) | interface([IOTAEditorServices70](IOTAEditorServices70)) | 
+| [IOTAEditorServices](IOTAEditorServices) | interface([IOTAEditorServices80](IOTAEditorServices80)) | 
+| [IOTAEditorViewServices140](IOTAEditorViewServices140) | interface([IInterface](IInterface)) | 
+| [IOTAEditorViewServices](IOTAEditorViewServices) | interface([IOTAEditorViewServices140](IOTAEditorViewServices140)) | 
+| [IOTAEditPosition](IOTAEditPosition) | interface([IUnknown](IUnknown)) | 
+| [IOTAEditReader](IOTAEditReader) | interface([IUnknown](IUnknown)) | 
+| [IOTAEditView40](IOTAEditView40) | interface([IInterface](IInterface)) | 
+| [IOTAEditView140](IOTAEditView140) | interface([IOTAEditView40](IOTAEditView40)) | 
+| [IOTAEditView145](IOTAEditView145) | interface([IOTAEditView140](IOTAEditView140)) | 
+| [IOTAEditView220](IOTAEditView220) | interface([IOTAEditView145](IOTAEditView145)) | 
+| [IOTAEditView](IOTAEditView) | interface([IOTAEditView220](IOTAEditView220)) | 
+| [IOTAEditWriter](IOTAEditWriter) | interface([IUnknown](IUnknown)) | 
+| [IOTAElideActions120](IOTAElideActions120) | interface([IUnknown](IUnknown)) | 
+| [IOTAElideActions150](IOTAElideActions150) | interface([IOTAElideActions120](IOTAElideActions120)) | 
+| [IOTAElideActions](IOTAElideActions) | interface([IOTAElideActions150](IOTAElideActions150)) | 
+| [IOTAElisionPreview](IOTAElisionPreview) | interface([IInterface](IInterface)) | 
+| [IOTAEnvironmentOptions140](IOTAEnvironmentOptions140) | interface([IOTAOptions](IOTAOptions)) | 
+| [IOTAEnvironmentOptions](IOTAEnvironmentOptions) | interface([IOTAEnvironmentOptions140](IOTAEnvironmentOptions140)) | 
+| [IOTAFile](IOTAFile) | interface([IUnknown](IUnknown)) | 
+| [IOTAFileFilter](IOTAFileFilter) | interface([IInterface](IInterface)) | 
+| [IOTAFileFilterByName](IOTAFileFilterByName) | interface([IOTAFileFilter](IOTAFileFilter)) | 
+| [IOTAFileFilterServices](IOTAFileFilterServices) | interface([IInterface](IInterface)) | 
+| [IOTAFileFilterWithCheckEncode](IOTAFileFilterWithCheckEncode) | interface([IOTAFileFilter](IOTAFileFilter)) | 
+| [IOTAFileSystem](IOTAFileSystem) | interface([IInterface](IInterface)) | 
+| [IOTAFileSystem80](IOTAFileSystem80) | interface([IOTAFileSystem](IOTAFileSystem)) | 
+| [IOTAFormEditor](IOTAFormEditor) | interface([IOTAEditor](IOTAEditor)) | 
+| [IOTAFormNotifier](IOTAFormNotifier) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTAFormWizard](IOTAFormWizard) | interface([IOTARepositoryWizard](IOTARepositoryWizard)) | 
+| [IOTAFormWizard100](IOTAFormWizard100) | interface([IOTAFormWizard](IOTAFormWizard)) | 
+| [IOTAGalleryCategory](IOTAGalleryCategory) | interface([IInterface](IInterface)) | 
+| [IOTAGalleryCategoryManager](IOTAGalleryCategoryManager) | interface([IInterface](IInterface)) | 
+| [IOTAGetItService220](IOTAGetItService220) | interface([IInterface](IInterface)) | 
+| [IOTAGetItService230](IOTAGetItService230) | interface([IOTAGetItService220](IOTAGetItService220)) | 
+| [IOTAGetItService](IOTAGetItService) | interface([IOTAGetItService230](IOTAGetItService230)) | 
+| [IOTAHelpInsight](IOTAHelpInsight) | interface([IDispatch](IDispatch)) | 
+| [IOTAHelpServices](IOTAHelpServices) | interface([IDispatch](IDispatch)) | 
+| [IOTAHelpTrait](IOTAHelpTrait) | interface([IDispatch](IDispatch)) | 
+| [IOTAHighlighter](IOTAHighlighter) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTAHighlighterPreview](IOTAHighlighterPreview) | interface([IInterface](IInterface)) | 
+| [IOTAHighlightServices](IOTAHighlightServices) | interface([IInterface](IInterface)) | 
+| [IOTAHistoryItem](IOTAHistoryItem) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTAHistoryServices](IOTAHistoryServices) | interface([IInterface](IInterface)) | 
+| [IOTAIDEInsightCategory](IOTAIDEInsightCategory) | interface([IInterface](IInterface)) | 
+| [IOTAIDEInsightNotifier](IOTAIDEInsightNotifier) | interface([IInterface](IInterface)) | 
+| [IOTAIDEInsightNotifier150](IOTAIDEInsightNotifier150) | interface([IInterface](IInterface)) | 
+| [IOTAIDEInsightService](IOTAIDEInsightService) | interface([IInterface](IInterface)) | 
+| [IOTAIDENotifier](IOTAIDENotifier) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTAIDENotifier50](IOTAIDENotifier50) | interface([IOTAIDENotifier](IOTAIDENotifier)) | 
+| [IOTAIDENotifier80](IOTAIDENotifier80) | interface([IOTAIDENotifier50](IOTAIDENotifier50)) | 
+| [IOTAIDEThemingServices250](IOTAIDEThemingServices250) | interface([IInterface](IInterface)) | 
+| [IOTAIDEThemingServices260](IOTAIDEThemingServices260) | interface([IOTAIDEThemingServices250](IOTAIDEThemingServices250)) | 
+| [IOTAIDEThemingServices](IOTAIDEThemingServices) | interface([IOTAIDEThemingServices260](IOTAIDEThemingServices260)) | 
+| [IOTAInsertWideChar](IOTAInsertWideChar) | interface([IUnknown](IUnknown)) | 
+| [IOTAKeyBindingServices](IOTAKeyBindingServices) | interface([IUnknown](IUnknown)) | 
+| [IOTAKeyboardBinding](IOTAKeyboardBinding) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTAKeyboardDiagnostics](IOTAKeyboardDiagnostics) | interface([IUnknown](IUnknown)) | 
+| [IOTAKeyboardServices](IOTAKeyboardServices) | interface([IUnknown](IUnknown)) | 
+| [IOTAKeyContext](IOTAKeyContext) | interface([IUnknown](IUnknown)) | 
+| [IOTALocalMenu](IOTALocalMenu) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTAMenuContext](IOTAMenuContext) | interface([IInterface](IInterface)) | 
+| [IOTAMenuWizard](IOTAMenuWizard) | interface([IOTAWizard](IOTAWizard)) | 
+| [IOTAMessageGroup](IOTAMessageGroup) | interface([IOTAMessageGroup90](IOTAMessageGroup90)) | 
+| [IOTAMessageGroup80](IOTAMessageGroup80) | interface([IUnknown](IUnknown)) | 
+| [IOTAMessageGroup90](IOTAMessageGroup90) | interface([IOTAMessageGroup80](IOTAMessageGroup80)) | 
+| [IOTAMessageNotifier](IOTAMessageNotifier) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTAMessageServices40](IOTAMessageServices40) | interface([IUnknown](IUnknown)) | 
+| [IOTAMessageServices50](IOTAMessageServices50) | interface([IOTAMessageServices40](IOTAMessageServices40)) | 
+| [IOTAMessageServices60](IOTAMessageServices60) | interface([IOTAMessageServices50](IOTAMessageServices50)) | 
+| [IOTAMessageServices70](IOTAMessageServices70) | interface([IOTAMessageServices60](IOTAMessageServices60)) | 
+| [IOTAMessageServices80](IOTAMessageServices80) | interface([IOTAMessageServices70](IOTAMessageServices70)) | 
+| [IOTAMessageServices](IOTAMessageServices) | interface([IOTAMessageServices80](IOTAMessageServices80)) | 
+| [IOTAModule140](IOTAModule140) | interface([IOTAModule70](IOTAModule70)) | 
+| [IOTAModule](IOTAModule) | interface([IOTAModule140](IOTAModule140)) | 
+| [IOTAModule40](IOTAModule40) | interface([IUnknown](IUnknown)) | 
+| [IOTAModule50](IOTAModule50) | interface([IOTAModule40](IOTAModule40)) | 
+| [IOTAModule70](IOTAModule70) | interface([IOTAModule50](IOTAModule50)) | 
+| [IOTAModuleCleanup](IOTAModuleCleanup) | interface([IInterface](IInterface)) | 
+| [IOTAModuleCreator](IOTAModuleCreator) | interface([IOTACreator](IOTACreator)) | 
+| [IOTAModuleData](IOTAModuleData) | interface([IInterface](IInterface)) | 
+| [IOTAModuleErrors](IOTAModuleErrors) | interface([IInterface](IInterface)) | 
+| [IOTAModuleInfo50](IOTAModuleInfo50) | interface([IUnknown](IUnknown)) | 
+| [IOTAModuleInfo160](IOTAModuleInfo160) | interface([IOTAModuleInfo50](IOTAModuleInfo50)) | 
+| [IOTAModuleInfo](IOTAModuleInfo) | interface([IOTAModuleInfo160](IOTAModuleInfo160)) | 
+| [IOTAModuleNotifier](IOTAModuleNotifier) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTAModuleNotifier80](IOTAModuleNotifier80) | interface([IOTAModuleNotifier](IOTAModuleNotifier)) | 
+| [IOTAModuleNotifier90](IOTAModuleNotifier90) | interface([IOTAModuleNotifier80](IOTAModuleNotifier80)) | 
+| [IOTAModuleRegions](IOTAModuleRegions) | interface([IInterface](IInterface)) | 
+| [IOTAModuleServices70](IOTAModuleServices70) | interface([IUnknown](IUnknown)) | 
+| [IOTAModuleServices](IOTAModuleServices) | interface([IOTAModuleServices70](IOTAModuleServices70)) | 
+| [IOTANotifier](IOTANotifier) | interface([IUnknown](IUnknown)) | 
+| [IOTAOptions](IOTAOptions) | interface([IUnknown](IUnknown)) | 
+| [IOTAPackageInfo](IOTAPackageInfo) | interface([IUnknown](IUnknown)) | 
+| [IOTAPackageServices140](IOTAPackageServices140) | interface([IUnknown](IUnknown)) | 
+| [IOTAPackageServices210](IOTAPackageServices210) | interface([IOTAPackageServices140](IOTAPackageServices140)) | 
+| [IOTAPackageServices](IOTAPackageServices) | interface([IOTAPackageServices210](IOTAPackageServices210)) | 
+| [IOTAPerformanceTimer](IOTAPerformanceTimer) | interface([IInterface](IInterface)) | 
+| [IOTAPersonalityHelpTrait](IOTAPersonalityHelpTrait) | interface([IDispatch](IDispatch)) | 
+| [IOTAPersonalityServices100](IOTAPersonalityServices100) | interface([IInterface](IInterface)) | 
+| [IOTAPersonalityServices140](IOTAPersonalityServices140) | interface([IOTAPersonalityServices100](IOTAPersonalityServices100)) | 
+| [IOTAPersonalityServices](IOTAPersonalityServices) | interface([IOTAPersonalityServices140](IOTAPersonalityServices140)) | 
+| [IOTAPrimaryCodeInsightManager](IOTAPrimaryCodeInsightManager) | interface([IDispatch](IDispatch)) | 
+| [IOTAProcess60](IOTAProcess60) | interface([IUnknown](IUnknown)) | 
+| [IOTAProcess70](IOTAProcess70) | interface([IOTAProcess60](IOTAProcess60)) | 
+| [IOTAProcess90](IOTAProcess90) | interface([IOTAProcess70](IOTAProcess70)) | 
+| [IOTAProcess150](IOTAProcess150) | interface([IOTAProcess90](IOTAProcess90)) | 
+| [IOTAProcess](IOTAProcess) | interface([IOTAProcess150](IOTAProcess150)) | 
+| [IOTAProcessModNotifier](IOTAProcessModNotifier) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTAProcessModule80](IOTAProcessModule80) | interface([IUnknown](IUnknown)) | 
+| [IOTAProcessModule90](IOTAProcessModule90) | interface([IOTAProcessModule80](IOTAProcessModule80)) | 
+| [IOTAProcessModule110](IOTAProcessModule110) | interface([IOTAProcessModule90](IOTAProcessModule90)) | 
+| [IOTAProcessModule](IOTAProcessModule) | interface([IOTAProcessModule110](IOTAProcessModule110)) | 
+| [IOTAProcessNotifier](IOTAProcessNotifier) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTAProcessNotifier90](IOTAProcessNotifier90) | interface([IOTAProcessNotifier](IOTAProcessNotifier)) | 
+| [IOTAProject40](IOTAProject40) | interface([IOTAModule](IOTAModule)) | 
+| [IOTAProject70](IOTAProject70) | interface([IOTAProject40](IOTAProject40)) | 
+| [IOTAProject90](IOTAProject90) | interface([IOTAProject70](IOTAProject70)) | 
+| [IOTAProject100](IOTAProject100) | interface([IOTAProject90](IOTAProject90)) | 
+| [IOTAProject120](IOTAProject120) | interface([IOTAProject100](IOTAProject100)) | 
+| [IOTAProject140](IOTAProject140) | interface([IOTAProject120](IOTAProject120)) | 
+| [IOTAProject150](IOTAProject150) | interface([IOTAProject140](IOTAProject140)) | 
+| [IOTAProject160](IOTAProject160) | interface([IOTAProject150](IOTAProject150)) | 
+| [IOTAProject](IOTAProject) | interface([IOTAProject160](IOTAProject160)) | 
+| [IOTAProjectBuilder40](IOTAProjectBuilder40) | interface([IUnknown](IUnknown)) | 
+| [IOTAProjectBuilder140](IOTAProjectBuilder140) | interface([IOTAProjectBuilder40](IOTAProjectBuilder40)) | 
+| [IOTAProjectBuilder](IOTAProjectBuilder) | interface([IOTAProjectBuilder140](IOTAProjectBuilder140)) | 
+| [IOTAProjectCompileNotifier](IOTAProjectCompileNotifier) | interface([IInterface](IInterface)) | 
+| [IOTAProjectCreator](IOTAProjectCreator) | interface([IOTACreator](IOTACreator)) | 
+| [IOTAProjectCreator50](IOTAProjectCreator50) | interface([IOTAProjectCreator](IOTAProjectCreator)) | 
+| [IOTAProjectCreator80](IOTAProjectCreator80) | interface([IOTAProjectCreator50](IOTAProjectCreator50)) | 
+| [IOTAProjectCreator160](IOTAProjectCreator160) | interface([IOTAProjectCreator80](IOTAProjectCreator80)) | 
+| [IOTAProjectCreator190](IOTAProjectCreator190) | interface([IOTAProjectCreator160](IOTAProjectCreator160)) | 
+| [IOTAProjectCurrentFolder](IOTAProjectCurrentFolder) | interface([IInterface](IInterface)) | 
+| [IOTAProjectDependenciesList](IOTAProjectDependenciesList) | interface([IInterface](IInterface)) | 
+| [IOTAProjectFileStorage](IOTAProjectFileStorage) | interface([IInterface](IInterface)) | 
+| [IOTAProjectFileStorageNotifier](IOTAProjectFileStorageNotifier) | interface([IInterface](IInterface)) | 
+| [IOTAProjectGroup160](IOTAProjectGroup160) | interface([IOTAModule](IOTAModule)) | 
+| [IOTAProjectGroup](IOTAProjectGroup) | interface([IOTAProjectGroup160](IOTAProjectGroup160)) | 
+| [IOTAProjectGroupCreator](IOTAProjectGroupCreator) | interface([IOTACreator](IOTACreator)) | 
+| [IOTAProjectGroupProjectDependencies](IOTAProjectGroupProjectDependencies) | interface([IInterface](IInterface)) | 
+| [IOTAProjectManager](IOTAProjectManager) | interface([IInterface](IInterface)) | 
+| [IOTAProjectManagerMenu](IOTAProjectManagerMenu) | interface([IOTALocalMenu](IOTALocalMenu)) | 
+| [IOTAProjectMenuContext](IOTAProjectMenuContext) | interface([IOTAMenuContext](IOTAMenuContext)) | 
+| [IOTAProjectMenuItemCreatorNotifier](IOTAProjectMenuItemCreatorNotifier) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTAProjectNotifier](IOTAProjectNotifier) | interface([IOTAModuleNotifier](IOTAModuleNotifier)) | 
+| [IOTAProjectOptions40](IOTAProjectOptions40) | interface([IOTAOptions](IOTAOptions)) | 
+| [IOTAProjectOptions70](IOTAProjectOptions70) | interface([IOTAProjectOptions40](IOTAProjectOptions40)) | 
+| [IOTAProjectOptions](IOTAProjectOptions) | interface([IOTAProjectOptions70](IOTAProjectOptions70)) | 
+| [IOTAProjectOptionsConfigurations140](IOTAProjectOptionsConfigurations140) | interface([IUnknown](IUnknown)) | 
+| [IOTAProjectOptionsConfigurations230](IOTAProjectOptionsConfigurations230) | interface([IOTAProjectOptionsConfigurations140](IOTAProjectOptionsConfigurations140)) | 
+| [IOTAProjectOptionsConfigurations](IOTAProjectOptionsConfigurations) | interface([IOTAProjectOptionsConfigurations230](IOTAProjectOptionsConfigurations230)) | 
+| [IOTAProjectResource](IOTAProjectResource) | interface([IOTAEditor](IOTAEditor)) | 
+| [IOTAProjectUnitScopes](IOTAProjectUnitScopes) | interface([IInterface](IInterface)) | 
+| [IOTAProjectWizard](IOTAProjectWizard) | interface([IOTARepositoryWizard](IOTARepositoryWizard)) | 
+| [IOTAProjectWizard100](IOTAProjectWizard100) | interface([IOTAProjectWizard](IOTAProjectWizard)) | 
+| [IOTARecord](IOTARecord) | interface([IUnknown](IUnknown)) | 
+| [IOTAReplaceOptions](IOTAReplaceOptions) | interface([IOTASearchOptions](IOTASearchOptions)) | 
+| [IOTARepositoryWizard](IOTARepositoryWizard) | interface([IOTAWizard](IOTAWizard)) | 
+| [IOTARepositoryWizard60](IOTARepositoryWizard60) | interface([IOTARepositoryWizard](IOTARepositoryWizard)) | 
+| [IOTARepositoryWizard80](IOTARepositoryWizard80) | interface([IOTARepositoryWizard60](IOTARepositoryWizard60)) | 
+| [IOTARepositoryWizard160](IOTARepositoryWizard160) | interface([IOTARepositoryWizard80](IOTARepositoryWizard80)) | 
+| [IOTARepositoryWizard190](IOTARepositoryWizard190) | interface([IOTARepositoryWizard160](IOTARepositoryWizard160)) | 
+| [IOTARepositoryWizard260](IOTARepositoryWizard260) | interface([IOTARepositoryWizard190](IOTARepositoryWizard190)) | 
+| [IOTAResourceEntry](IOTAResourceEntry) | interface([IUnknown](IUnknown)) | 
+| [IOTAScaleable](IOTAScaleable) | interface([IInterface](IInterface)) | 
+| [IOTASearchOptions](IOTASearchOptions) | interface([IUnknown](IUnknown)) | 
+| [IOTAServices50](IOTAServices50) | interface([IUnknown](IUnknown)) | 
+| [IOTAServices60](IOTAServices60) | interface([IOTAServices50](IOTAServices50)) | 
+| [IOTAServices70](IOTAServices70) | interface([IOTAServices60](IOTAServices60)) | 
+| [IOTAServices100](IOTAServices100) | interface([IOTAServices70](IOTAServices70)) | 
+| [IOTAServices110](IOTAServices110) | interface([IOTAServices100](IOTAServices100)) | 
+| [IOTAServices140](IOTAServices140) | interface([IOTAServices110](IOTAServices110)) | 
+| [IOTAServices160](IOTAServices160) | interface([IOTAServices140](IOTAServices140)) | 
+| [IOTAServices](IOTAServices) | interface([IOTAServices160](IOTAServices160)) | 
+| [IOTASourceBreakpoint](IOTASourceBreakpoint) | interface([IOTABreakpoint](IOTABreakpoint)) | 
+| [IOTASourceEditor70](IOTASourceEditor70) | interface([IOTAEditor](IOTAEditor)) | 
+| [IOTASourceEditor180](IOTASourceEditor180) | interface([IOTASourceEditor70](IOTASourceEditor70)) | 
+| [IOTASourceEditor](IOTASourceEditor) | interface([IOTASourceEditor180](IOTASourceEditor180)) | 
+| [IOTASpeedSetting](IOTASpeedSetting) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTASplashScreenServices](IOTASplashScreenServices) | interface([IInterface](IInterface)) | 
+| [IOTAStreamModifyTime](IOTAStreamModifyTime) | interface([IInterface](IInterface)) | 
+| [IOTAStrings](IOTAStrings) | interface([IInterface](IInterface)) | 
+| [IOTASyncEditNotifier](IOTASyncEditNotifier) | interface([IInterface](IInterface)) | 
+| [IOTASyncEditPoint](IOTASyncEditPoint) | interface([IOTASyncEditPoint100](IOTASyncEditPoint100)) | 
+| [IOTASyncEditPoint100](IOTASyncEditPoint100) | interface([IInterface](IInterface)) | 
+| [IOTASyncEditPoints](IOTASyncEditPoints) | interface([IInterface](IInterface)) | 
+| [IOTATabOrderable](IOTATabOrderable) | interface([IInterface](IInterface)) | 
+| [IOTAThread50](IOTAThread50) | interface([IUnknown](IUnknown)) | 
+| [IOTAThread60](IOTAThread60) | interface([IOTAThread50](IOTAThread50)) | 
+| [IOTAThread70](IOTAThread70) | interface([IOTAThread60](IOTAThread60)) | 
+| [IOTAThread90](IOTAThread90) | interface([IOTAThread70](IOTAThread70)) | 
+| [IOTAThread110](IOTAThread110) | interface([IOTAThread90](IOTAThread90)) | 
+| [IOTAThread120](IOTAThread120) | interface([IOTAThread110](IOTAThread110)) | 
+| [IOTAThread140](IOTAThread140) | interface([IOTAThread120](IOTAThread120)) | 
+| [IOTAThread150](IOTAThread150) | interface([IOTAThread140](IOTAThread140)) | 
+| [IOTAThread](IOTAThread) | interface([IOTAThread150](IOTAThread150)) | 
+| [IOTAThreadNotifier](IOTAThreadNotifier) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTAThreadNotifier160](IOTAThreadNotifier160) | interface([IOTAThreadNotifier](IOTAThreadNotifier)) | 
+| [IOTATimerServices](IOTATimerServices) | interface([IInterface](IInterface)) | 
+| [IOTAToDoManager](IOTAToDoManager) | interface([IUnknown](IUnknown)) | 
+| [IOTAToDoServices](IOTAToDoServices) | interface([IUnknown](IUnknown)) | 
+| [IOTAToolsFilter60](IOTAToolsFilter60) | interface([IUnknown](IUnknown)) | 
+| [IOTAToolsFilter](IOTAToolsFilter) | interface([IOTAToolsFilter60](IOTAToolsFilter60)) | 
+| [IOTAToolsFilterNotifier](IOTAToolsFilterNotifier) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTATransactionItem](IOTATransactionItem) | interface([IInterface](IInterface)) | 
+| [IOTATypeLibEditor](IOTATypeLibEditor) | interface([IOTAEditor](IOTAEditor)) | 
+| [IOTATypeLibModule](IOTATypeLibModule) | interface([IOTAModule](IOTAModule)) | 
+| [IOTATypeLibrary](IOTATypeLibrary) | interface([IInterface](IInterface)) | 
+| [IOTAVersionControlNotifier](IOTAVersionControlNotifier) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTAVersionControlNotifier150](IOTAVersionControlNotifier150) | interface([IOTAVersionControlNotifier](IOTAVersionControlNotifier)) | 
+| [IOTAVersionControlServices](IOTAVersionControlServices) | interface([IInterface](IInterface)) | 
+| [IOTAWizard](IOTAWizard) | interface([IOTANotifier](IOTANotifier)) | 
+| [IOTAWizardServices](IOTAWizardServices) | interface([IUnknown](IUnknown)) | 
 
