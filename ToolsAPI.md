@@ -1,7 +1,3 @@
-# ToolsAPI
-
-***
-
 Contains interfaces that you can access when you add the ToolsAPI unit to your package/unit.
 
 | Package | designide270.bpl |
