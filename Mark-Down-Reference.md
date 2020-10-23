@@ -1,4 +1,8 @@
-General references related to working with Markdown
+General references related to working with Markdown.
+
+
+## Wiki notes 
+In a table / cell within a wiki, escape a \| by specifying a \ before a |\, like so: \\|\.
 
 ## Markdown Editors 
 * **[HackMD](https://hackmd.io/)** - Collaborative editor with GitHub integration
