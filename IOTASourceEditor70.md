@@ -13,13 +13,13 @@ Up to Parent: [IOTAEditor](IOTAEditor)
 | GetEditView |  Return the Indexed view.  | 
 | GetLinesInBuffer |  Returns the total number of lines in this source editor.  | 
 | SetSyntaxHighlighter |  Change the syntax highlighter for this buffer or if shQuery is set, simply return the currently set highlighter. SetSyntaxHighlighter is deprecated. Use the IOTAEditOptions.  | 
-| GetBlockAfter |  These functions will affect all views on this buffer.  | 
+| GetBlockAfter |   | 
 
 | Property | Description |
 | ------------- | ------------- |
-| BlockStart | | 
-| BlockAfter | | 
-| BlockType | | 
-| BlockVisible | | 
-| EditViewCount | | 
-| EditViews | | 
+| BlockStart | Calls GetBlockStart or SetBlockStart. | 
+| BlockAfter | Calls GetBlockAfter or SetBlockAfter. | 
+| BlockType | Calls GetBlockType or SetBlockType. | 
+| BlockVisible | Calls GetBlockVisible or SetBlockVisible. | 
+| EditViewCount | Calls GetEditViewCount. | 
+| EditViews | Calls GetEditView. | 
