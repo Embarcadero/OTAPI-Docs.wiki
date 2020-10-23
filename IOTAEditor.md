@@ -2,7 +2,7 @@ IOTAEditor methods and properties.
 
 ***
 
-Up to Parent: [IOTAEditor](IOTAEditor)
+Up to Parent: [IUnknown](IUnknown)
 
 | Method | Description |
 | ------------- | ------------- |
