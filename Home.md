@@ -2,6 +2,7 @@
 WORK IN PROGRESS.
 Most links are empty.
 Please feel free to add or modify details.
+The philosophy of this wiki is to add as much information as possible, which is currently missing in the Open Tools API, and then add useful information which can help in developing any plugins into the RAD Studio IDE.
 ```
 Look at [IOTANotifier](https://github.com/Embarcadero/OTAPI-Docs/wiki/IOTANotifier) and [IOTADebuggerServices150](https://github.com/Embarcadero/OTAPI-Docs/wiki/IOTADebuggerServices150) for inspiration on how to add methods and properties.
 ***
