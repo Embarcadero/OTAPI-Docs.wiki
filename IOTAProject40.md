@@ -2,7 +2,7 @@ IOTAProject40 methods and properties.
 
 ***
 
-Up to Parent: [IOTAProject40](IOTAProject40)
+Up to Parent: [IOTAModule](IOTAModule)
 
 | Method | Description |
 | ------------- | ------------- |
