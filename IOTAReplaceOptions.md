@@ -15,6 +15,6 @@ Up to Parent: [IOTASearchOptions](IOTASearchOptions)
 
 | Property | Description |
 | ------------- | ------------- |
-| PromptOnReplace | Calls GetPromptOnReplace or SetPromptOnReplace | 
-| ReplaceAll | Calls GetReplaceAll or SetReplaceAll | 
-| ReplaceText | Calls GetReplaceText or SetReplaceText | 
+| PromptOnReplace | Calls GetPromptOnReplace or SetPromptOnReplace. | 
+| ReplaceAll | Calls GetReplaceAll or SetReplaceAll. | 
+| ReplaceText | Calls GetReplaceText or SetReplaceText. | 
