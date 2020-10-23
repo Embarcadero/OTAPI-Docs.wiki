@@ -6,7 +6,7 @@ Up to Parent: [IOTABuildConfiguration140](IOTABuildConfiguration140)
 
 | Method | Description |
 | ------------- | ------------- |
-| GetPlatformConfiguration| Returns the IOTABuildConfiguration for the specified PlatformName. | 
+| GetPlatformConfiguration| Returns the [IOTABuildConfiguration](IOTABuildConfiguration) for the specified PlatformName. | 
 | GetPlatform | Returns the platform name. |
 | GetPlatforms| Returns the platform names. |
 
