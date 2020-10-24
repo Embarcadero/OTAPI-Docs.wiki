@@ -21,7 +21,7 @@
 
 
 ## Hierarchy
-Up to Parent: [IOTAProjectOptionsConfigurations230](IOTAProjectOptionsConfigurations230)
+Up to Parent: [IUnknown](IUnknown)
 
 ## Methods
 | Method | Description |
