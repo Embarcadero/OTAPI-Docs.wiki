@@ -3,9 +3,9 @@ IOTAEditView is an interface to the visual source editor. Every file open and vi
 
 The view has three ways to specify a position in the editor buffer or view. Different functions require different ways of specifying positions, and functions permit converting between the representations. The three representations are:
 
-Linear position: linear offset from the start of the buffer, expressed as an integer. This is the traditional way to specify a file offset.
-	Character position: line number and character offset within the line, expressed as a TOTACharPos record. The first character in the buffer is at line 1, character index 0. Each tab character takes up 1 character position.
-	Editor position: line number and column offset from the left margin, expressed as a TOTAEditPos record. Tabs are expanded to the tab stops set in the Editor Options. The first character in the buffer is at line 1, column 1.
+1. Linear position: linear offset from the start of the buffer, expressed as an integer. This is the traditional way to specify a file offset.
+2. Character position: line number and character offset within the line, expressed as a TOTACharPos record. The first character in the buffer is at line 1, character index 0. Each tab character takes up 1 character position.
+3. Editor position: line number and column offset from the left margin, expressed as a TOTAEditPos record. Tabs are expanded to the tab stops set in the Editor Options. The first character in the buffer is at line 1, column 1.
 
 ## Hierarchy
 Up to Parent: [IInterface](IInterface)
