@@ -1,4 +1,5 @@
-IOTAOptions methods and properties.
+IOTAOptions is a base interface for environment and project options. Options are stored as a list of option names, types, and values. Most options are integers, enumerated literals, or strings. Some are string lists, in which case the type is tkClass, and the value is a TStringList pointer.
+Editor, search, and replace options do not use IOTAOptions.
 
 ***
 
