@@ -1,8 +1,12 @@
-INTAAddInOptions methods and properties.
+## Descrption
 
-***
+A description of INTAAddInOptions.
+
+## Hierarchy
 
 Up to Parent: [IUnknown](IInterface)
+
+## Methods
 
 | Method | Description |
 | ------------- | ------------- |
@@ -14,6 +18,8 @@ Up to Parent: [IUnknown](IInterface)
 | ValidateContents | Called before the dialog is closed. Allows you to validate the input on your option page.  If there is invalid input, you should display an error message and return False.  Return True if there are no errors. |
 | GetHelpContext | Return the Help Context for this options page. | 
 | IncludeInIDEInsight | Indicates whether or not this page will be automatically included in IDE Insight.  If True, it will be included in the "Preferences" node like all built-in pages from the Tools \| Options dialog.  It is recommended that you return True. |
+
+## Properties
 
 | Property | Description |
 | ------------- | ------------- |
