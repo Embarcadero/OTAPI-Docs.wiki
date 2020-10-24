@@ -1,11 +1,10 @@
+## Description
 If an IOTAHighlighter implements IOTAHighlighterPreview, a preview of that highlighter's code will be shown in the color page.
 
-IOTAHighlighterPreview methods and properties.
-
-***
-
+## Hierarchy
 Up to Parent: [IInterface](IInterface)
 
+## Description
 | Method | Description |
 | ------------- | ------------- |
 | GetDisplayName | The display name for the source sample. |
@@ -21,4 +20,5 @@ Up to Parent: [IInterface](IInterface)
 | GetBlockEndLine |  |
 | GetBlockEndCol |  |
  
+## Properties
 There are no properties.
