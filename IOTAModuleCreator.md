@@ -26,10 +26,10 @@ Up to Parent: [IOTACreator](IOTACreator)
 ## Properties
 | Property | Description |
 | ------------- | ------------- |
-| AncestorName | Calls GetAncestorName | 
-| FormName | Calls GetFormName | 
-| ImplFileName | Calls GetImplFileName | 
-| IntfFileName | Calls GetIntfFileName | 
-| MainForm | Calls GetMainForm | 
-| ShowForm | Calls GetShowForm | 
-| ShowSource | Calls GetShowSource | 
+| AncestorName | Calls GetAncestorName. | 
+| FormName | Calls GetFormName. | 
+| ImplFileName | Calls GetImplFileName. | 
+| IntfFileName | Calls GetIntfFileName. | 
+| MainForm | Calls GetMainForm. | 
+| ShowForm | Calls GetShowForm. | 
+| ShowSource | Calls GetShowSource. | 
