@@ -2,7 +2,8 @@ General references related to working with Markdown.
 
 
 ## Wiki notes 
-In a table / cell within a wiki, escape a \| by specifying a \ before a |\, like so: \\|\.
+In a table / cell within a wiki, escape a \| by specifying a \ before a |\, like so: \\|\. <br />
+In Markdown, use \<br /\> to break a line (ie, newline).
 
 ## Markdown Editors 
 * **[HackMD](https://hackmd.io/)** - Collaborative editor with GitHub integration
