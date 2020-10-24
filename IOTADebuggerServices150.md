@@ -1,5 +1,5 @@
 ## Description
-A description of IOTADebuggerServices150.
+This interface allows developers to manipulate breakpoints, register and unregister debug visualizers, as well as process debug events in addition to all supported methods and properties provided by the [parent interface, IOTADebuggerServices120](IOTADebuggerServices120).
 
 ## Hierarchy
 Up to Parent: [IOTADebuggerServices120](IOTADebuggerServices120)
@@ -7,7 +7,7 @@ Up to Parent: [IOTADebuggerServices120](IOTADebuggerServices120)
 ## Methods
 | Method | Description |
 | ------------- | ------------- |
-| GetModuleBkptCount | Returns the number of Module Load breakpoints currently set |
+| GetModuleBkptCount | Returns the number of Module Load breakpoints currently set. |
 | GetModuleBkpt | Returns the module name for the index'th Module Load breakpoint. |
 | NewModuleBreakpoint | Creates a new Module load breakpoint. |
 | RemoveModuleBreakpoint | Removes a Module Load breakpoint. |
