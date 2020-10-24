@@ -1,3 +1,4 @@
+## Description
  Use the IOTAEditWriter class to gain write access to an editor buffer:
 
     NOTES:
@@ -19,12 +20,10 @@
      o An IOTAEditWriter should never be active at the same time as an IOTAEditReader.
 
 
-IOTAEditWriter methods and properties.
-
-***
-
+## Hierarchy
 Up to Parent: [IOTAProjectOptionsConfigurations230](IOTAProjectOptionsConfigurations230)
 
+## Methods
 | Method | Description |
 | ------------- | ------------- |
 | CopyTo| | 
@@ -33,6 +32,7 @@ Up to Parent: [IOTAProjectOptionsConfigurations230](IOTAProjectOptionsConfigurat
 | Position||
 | GetCurrentPos||
 
+## Properties
 | Property | Description |
 | ------------- | ------------- |
 | CurrentPos| Calls GetCurrentPos.|
