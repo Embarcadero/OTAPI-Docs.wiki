@@ -3,7 +3,7 @@ IOTACreator is a base interface for all creators.
 
 All creators inherit from IOTACreator, so your creator class must implement all the methods of IOTACreator in addition to the methods of the derived class.
 
-To use a creator, you must write a class that implements one of the creator subclasses (IOTAModuleCreator, IOTAAdditionalFilesModuleCreator, IOTAProjectCreator, or IOTAProjectGroupCreator). The creator can create a default project or file by returning a predefined creator type and returning empty values for all the other methods. A creator can take more control over the module being created by returning an empty string for the creator type and supplying all necessary information for the other methods.
+To use a creator, you must write a class that implements one of the creator subclasses ([IOTAModuleCreator](IOTAModuleCreator), [IOTAAdditionalFilesModuleCreator](IOTAAdditionalFilesModuleCreator), [IOTAProjectCreator](IOTAProjectCreator), or [IOTAProjectGroupCreator](IOTAProjectGroupCreator)). The creator can create a default project or file by returning a predefined creator type and returning empty values for all the other methods. A creator can take more control over the module being created by returning an empty string for the creator type and supplying all necessary information for the other methods.
 
 Note that a creator object creates a module, and that a module is a logically related group of open files. The module might represent a new unit or other files, but it can just as easily represent existing files.
 
