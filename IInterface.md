@@ -1,4 +1,7 @@
+## Description
 Note: IUnknown is an alias to IInterface.
+
+## Methods
 
 | Method | Description |
 | ------------- | ------------- |
