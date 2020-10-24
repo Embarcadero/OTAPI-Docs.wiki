@@ -11,4 +11,4 @@ Up to Parent: [IOTAProjectOptions40](IOTAProjectOptions40)
 
 | Property | Description |
 | ------------- | ------------- |
-| ModifiedState | Calls GetModifiedState or SetModifiedState.|
+| [ModifiedState](IOTAProjectOptions70_ModifiedState) | Calls GetModifiedState or SetModifiedState.|
