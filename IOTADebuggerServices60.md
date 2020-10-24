@@ -1,9 +1,10 @@
-IOTADebuggerServices90 methods and properties.
+## Description
+A description of IOTADebuggerServices90.
 
-***
-
+## Hierarchy
 Up to Parent: [IUnknown](IUnknown)
 
+## Methods
 | Method | Description |
 | ------------- | ------------- |
 | AddNotifier | Adds an [IOTADebuggerNotifier](IOTADebuggerNotifier). |
@@ -24,6 +25,7 @@ Up to Parent: [IUnknown](IUnknown)
 | RemoveNotifier | Removes the index'd [IOTADebuggerNotifier](IOTADebuggerNotifier). |
 | SetCurrentProcess | Sets the current process. |
 
+## Properties
 | Property | Description |
 | ------------- | ------------- |
 | AddressBkptCount | Returns the count of address breakpoints. |
