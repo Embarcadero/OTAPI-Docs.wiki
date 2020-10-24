@@ -1,4 +1,5 @@
- Use the IOTAEditReader class to gain read access to an editor buffer:
+## Description
+Use the IOTAEditReader class to gain read access to an editor buffer:
 
     NOTES:
      o The buffer is accessed as a linear "file" with line breaks included.
@@ -10,14 +11,13 @@
     WARNING!!!
      o An IOTAEditReader should never be active at the same time as an IOTAEditWriter.
 
-IOTAEditReader methods and properties.
-
-***
-
+## Hierarchy
 Up to Parent: [IUnknown](IInterface)
 
+## Methods
 | Method | Description |
 | ------------- | ------------- |
 | GetText |  | 
 
+## Properties
 There are no properties.
