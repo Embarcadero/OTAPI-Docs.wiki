@@ -1,9 +1,12 @@
-IOTAEditPosition methods and properties.
+## Description
+IOTAEditPosition is an interface for the caret position in the source editor. IOTAEditPosition returns information about the caret position in the source editor and about the text under and near the caret. It also permits inserting and deleting text at the caret, searching for text, replacing text, and moving the caret.
 
-***
+If you need to read, write, or modify small amounts of text, IOTAEditPosition is often simplest to use. For large amounts of text, you might find it easier to use an edit reader or edit writer.
 
+## Hierarchy
 Up to Parent: [IUnknown](IUnknown)
 
+## Methods
 | Method | Description |
 | ------------- | ------------- |
 | Align | |
@@ -47,6 +50,7 @@ Up to Parent: [IUnknown](IUnknown)
 | SearchAgain | |
 | Tab | |
 
+## Properties
 | Property | Description |
 | ------------- | ------------- |
 | Character | Calls GetCharacter | 
