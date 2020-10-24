@@ -1,14 +1,20 @@
-IOTABuildConfiguration150 methods and properties.
+## Description
 
-***
+A description of IOTABuildConfiguration150.
+
+## Hierarchy
 
 Up to Parent: [IOTABuildConfiguration140](IOTABuildConfiguration140)
+
+## Methods
 
 | Method | Description |
 | ------------- | ------------- |
 | GetPlatformConfiguration| Returns the [IOTABuildConfiguration](IOTABuildConfiguration) for the specified PlatformName. | 
 | GetPlatform | Returns the platform name. |
 | GetPlatforms| Returns the platform names. |
+
+## Properties
 
 | Property | Description |
 | ------------- | ------------- |
