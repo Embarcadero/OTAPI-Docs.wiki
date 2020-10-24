@@ -1,5 +1,5 @@
 ## Description
-A description of IOTADebuggerServices90.
+This interface allows developers to manipulate processes, breakpoints and debugger notifiers.
 
 ## Hierarchy
 Up to Parent: [IUnknown](IUnknown)
