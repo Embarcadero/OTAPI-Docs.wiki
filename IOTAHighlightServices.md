@@ -1,9 +1,11 @@
-IOTAHighlightServices methods and properties.
+## Description
 
-***
+A description of IOTAHighlightServices.
 
+## Hierarchy
 Up to Parent: [IInterface](IInterface)
 
+## Methods
 | Method | Description |
 | ------------- | ------------- |
 | GetHighlighterCount | |
@@ -11,6 +13,7 @@ Up to Parent: [IInterface](IInterface)
 | AddHighlighter|  | 
 | RemoveHighlighter|  | 
 
+## Properties
 | Property | Description |
 | ------------- | ------------- |
 | Highlighter| Calls GetHighlighter |
