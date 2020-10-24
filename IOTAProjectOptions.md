@@ -1,4 +1,4 @@
-IOTAProjectOptions methods and properties.
+IOTAProjectOptions is an interface for project options.
 
 ***
 
