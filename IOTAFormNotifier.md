@@ -1,7 +1,7 @@
 ## Description
 IOTAFormNotifier is an interface for a form notifier. IOTAFormNotifier is an editor notifier that calls back to a wizard when something interesting happens in the form editor. The most notable event is when a component is about to be renamed. All of the callback functions inherited from [IOTANotifier](IOTANotifier) are used. Note that Modified is called for every property change (such as moving a component), so your callback function should return promptly.
 
-A form notifier does not call AfterSave or BeforeSave. (See the FormSaving method.)
+A form notifier does not call AfterSave or BeforeSave (see the FormSaving method).
 
 ## Hierarchy
 Up to Parent: [IOTANotifier](IOTANotifier)
