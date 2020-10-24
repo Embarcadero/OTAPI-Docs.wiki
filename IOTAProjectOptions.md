@@ -1,4 +1,4 @@
-IOTAProjectOptions is an interface for project options.
+IOTAProjectOptions is an interface for project options, and allows a developer to get or set a project’s options. An option has a name, type, and value. See [IOTAOptions](IOTAOptions) for details.
 
 ***
 
