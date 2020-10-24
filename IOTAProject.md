@@ -2,6 +2,8 @@ IOTAProject is a module interface for a project. Cast an [IOTAModule](IOTAModule
 
 Using a project interface, you can obtain information about the modules in a project, get or set the project options, compile the project, add a file to the project, or remove a file from the project.
 
+IOTAProject169 methods and properties.
+
 ***
 
 Up to Parent: [IOTAProject160](IOTAProject160)
