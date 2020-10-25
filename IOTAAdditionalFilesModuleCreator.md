@@ -15,7 +15,7 @@ Up to Parent: [IOTAModuleCreator](IOTAModuleCreator)
 | GetAdditionalFilesCount |  Get number of additional files.  | 
 | NewAdditionalFileSource |  Create and return the source for this additional file.  | 
 | GetAdditionalFileName |  Return the additional filename, or blank to have the IDE create a new unique one.  | 
-| GetAdditionalFileExt |  Get the file extent used to create a new file name.  | 
+| GetAdditionalFileExt |  Get the file extension used to create a new file name.  | 
 
 ## Properties
 There are no properties.
