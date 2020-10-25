@@ -1,17 +1,43 @@
+## Description
 BorlandIDEServices is a variable to IBorlandIDEServices, and is the variable from which you obtain various interfaces to use.
 
-For example,
+To obtain any of the specialized services, you can use the [Supports](http://docwiki.embarcadero.com/Libraries/en/System.SysUtils.Supports) function, or the [as](http://docwiki.embarcadero.com/RADStudio/en/Class_References#The_as_Operator) keyword.
+
+## Usage
 
 ```
 var
   LDebuggerServices: IOTADebuggerServices;
-```
 
-```
 if Supports(BorlandIDEServices, IOTADebuggerServices, LDebuggerServices) then
   begin
     // do something with LDebuggerServices here...
   end;
+```
+```
+var
+  LServices: IOTA...; // use the full type name here
+
+if Supports(BorlandIDEServices, IOTA...., LServices) then
+  begin
+    // Do something with LServices
+  end;
+```
+
+```
+var
+  LNTAType: INTA...; // use the full type name here
+
+if Supports(BorlandIDEServices, INTA..., LNTAType) then
+  begin
+    // Do something with LNTAType
+  end;
+```
+
+```
+var LPackageServices: IOTAPackageServices210 := BorlandIDEServices as IOTAPackageServices210;
+
+LPackageServices.InstallPackage(...);
 ```
 
 The following are interfaces that you can query from BorlandIDEServices:
@@ -51,10 +77,10 @@ The following are interfaces that you can query from BorlandIDEServices:
 [INTAPaletteContextMenu](INTAPaletteContextMenu) | {B58639BC-4332-45BF-A79E-D4977EE7E024} |
 [INTAPropInspServices](INTAPropInspServices) | {5891E776-BAFA-4EA5-AEE6-E32F210B5326} |
 [INTAServices](INTAServices) | {8209041F-F37F-4570-88B8-6C310FFFF81A} |
-[INTAServices120](INTAServices120) | {26B056B7-FB49-41BC-A8C2-151DE1EBF465} |
 [INTAServices40](INTAServices40) | {3C7F3267-F0BF-11D1-AB1E-00C04FB16FB3} |
 [INTAServices70](INTAServices70) | {C17B3DF1-DFE5-11D2-A8C7-00C04FA32F53} |
 [INTAServices90](INTAServices90) | {89160C3A-8EF4-4D2E-8FD5-D8492F61DB3E} |
+[INTAServices120](INTAServices120) | {26B056B7-FB49-41BC-A8C2-151DE1EBF465} |
 [IOTAAboutBoxService](IOTAAboutBoxService) | {5C01B0EE-E660-4474-8B18-3676F20006AC} |
 [IOTAAboutBoxServices](IOTAAboutBoxServices) | {62A2F7FD-16F1-45B9-9417-A2D293D07A22} |
 [IOTAAboutBoxServices120](IOTAAboutBoxServices120) | {1DD6FC0B-32F9-4161-A81A-9BE214F9F30D} |
@@ -66,8 +92,8 @@ The following are interfaces that you can query from BorlandIDEServices:
 [IOTABitmapService](IOTABitmapService) | {9B9487F0-3F83-4817-AACD-3C84D2FEF954} |
 [IOTACodeFormatterServices](IOTACodeFormatterServices) | {652A289F-A67F-4C3F-876C-992DF644B8C1} |
 [IOTACodeInsightServices](IOTACodeInsightServices) | {FD980885-AF2D-4D29-8EFB-2EAE52C37596} |
-[IOTACodeInsightServices270](IOTACodeInsightServices270) | {EE5C42A9-DBC8-4C5D-B28E-528024CBC97C} |
 [IOTACodeInsightServices60](IOTACodeInsightServices60) | {476904F8-89A9-4CD8-A71E-164660659763} |
+[IOTACodeInsightServices270](IOTACodeInsightServices270) | {EE5C42A9-DBC8-4C5D-B28E-528024CBC97C} |
 [IOTACodeInsightSymbolList](IOTACodeInsightSymbolList) | {4CA1CDFD-BD9A-4628-94AE-9BF3EB2DA22E} |
 [IOTACodeQueryServices](IOTACodeQueryServices) | {03598A83-60A5-4608-81C8-F5F7739C3637} |
 [IOTACodeTemplateServices](IOTACodeTemplateServices) | {92E1F6C0-1273-4412-9728-C83CA94AC9D0} |
@@ -77,10 +103,10 @@ The following are interfaces that you can query from BorlandIDEServices:
 [IOTACustomMergeManager](IOTACustomMergeManager) | {B04FCE64-E57F-47E8-BA6A-2E96AD737BBA} |
 [IOTADataExplorerService](IOTADataExplorerService) | {51DC9F09-3DF5-4FB2-8DC1-A9BA137FA6BD} |
 [IOTADebuggerServices](IOTADebuggerServices) | {587EAFAE-B8B2-4007-A233-BE09052BB67A} |
-[IOTADebuggerServices120](IOTADebuggerServices120) | {29AE42CE-006A-4A96-A0BB-0D63D9E83A5C} |
-[IOTADebuggerServices150](IOTADebuggerServices150) | {DC682429-BB92-4AF7-9E62-26557D68DE75} |
 [IOTADebuggerServices60](IOTADebuggerServices60) | {0E3B9D7A-E119-11D1-AB0C-00C04FB16FB3} |
 [IOTADebuggerServices90](IOTADebuggerServices90) | {A797823A-6BD7-41A4-B36B-3A831A737B2D} |
+[IOTADebuggerServices120](IOTADebuggerServices120) | {29AE42CE-006A-4A96-A0BB-0D63D9E83A5C} |
+[IOTADebuggerServices150](IOTADebuggerServices150) | {DC682429-BB92-4AF7-9E62-26557D68DE75} |
 [IOTADeploymentService](IOTADeploymentService) | {658EBC6E-E96F-45FA-934B-505D158852C7} |
 [IOTADesignerCommandServices](IOTADesignerCommandServices) | {C18D655E-54B1-412D-BECF-584B08838827} |
 [IOTADesignerDeviceServices](IOTADesignerDeviceServices) | {FFF44A3C-B434-4E84-A58E-E5CF52DAB09A} |
@@ -160,13 +186,13 @@ The following are interfaces that you can query from BorlandIDEServices:
 [IOTARemoteProfileServices230](IOTARemoteProfileServices230) | {9BF5A1F9-CE88-4C92-8906-F12307D56FC1} |
 [IOTAService](IOTAService) | {724986CC-FE2A-4691-9495-A1C20328A5BE} |
 [IOTAServices](IOTAServices) | {D1358CFB-9B5C-4E6C-BC4B-C6D06C6689C1} |
+[IOTAServices50](IOTAServices50) | {7FD1CE91-E053-11D1-AB0B-00C04FB16FB3} |
+[IOTAServices60](IOTAServices60) | {577ECE00-59EE-4F21-8190-9FD8A45FE550} |
+[IOTAServices70](IOTAServices70) | {0044BB24-425D-D611-9CF1-00C04FA06AFC} |
 [IOTAServices100](IOTAServices100) | {33B33186-3CEC-4624-970E-417A8FE14089} |
 [IOTAServices110](IOTAServices110) | {17A48937-2C9C-4543-AB6D-2CF13BAE544B} |
 [IOTAServices140](IOTAServices140) | {80E56DFA-82B2-425A-921E-8E5ED6164A11} |
 [IOTAServices160](IOTAServices160) | {86602DE0-50BF-4AE5-BAF4-D9438BD33218} |
-[IOTAServices50](IOTAServices50) | {7FD1CE91-E053-11D1-AB0B-00C04FB16FB3} |
-[IOTAServices60](IOTAServices60) | {577ECE00-59EE-4F21-8190-9FD8A45FE550} |
-[IOTAServices70](IOTAServices70) | {0044BB24-425D-D611-9CF1-00C04FA06AFC} |
 [IOTASplashScreenService](IOTASplashScreenService) | {2550066E-CF92-475E-8C27-EBDC6CEFB3D8} |
 [IOTAStructureNotifier](IOTAStructureNotifier) | {F158EF17-342C-46AA-BA06-5DCD544354BF} |
 [IOTAStructureView](IOTAStructureView) | {9A4B002F-C7D6-4114-BC6D-704E5F323C48} |
