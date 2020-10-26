@@ -14,6 +14,4 @@ Up to Parent: [IUnknown](IUnknown)
 | SaveFile | Saves the specified file.|
 
 ## Properties
-| Property | Description |
-| ------------- | ------------- |
 There are no properties.
