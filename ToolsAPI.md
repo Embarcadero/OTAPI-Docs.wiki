@@ -1,6 +1,7 @@
+## Description
 Contains interfaces that you can access by querying [BorlandIDEServices](BorlandIDEServices) when you add the ToolsAPI unit to your package/unit.
 
-| Package | designide270.bpl |
+| Package | designide |
 | ------------- | ------------- |
 
 ## Interfaces
