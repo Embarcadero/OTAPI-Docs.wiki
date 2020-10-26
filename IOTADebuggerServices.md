@@ -1,5 +1,5 @@
 ## Description
-A description of IOTADebuggerServices.
+IOTADebuggerServices is the interface to the integrated debugger and provides access to it. Most of the debugger capabilities are exposed in the Tools API: breakpoints, processes, and threads.
 
 ## Hierarchy
 Up to Parent: [IOTADebuggerServices150](IOTADebuggerServices150)
