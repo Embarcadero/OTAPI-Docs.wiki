@@ -1,6 +1,5 @@
 ## Descrption
-
-A description of INTAAddInOptions.
+INTAAddInOptions allows a developer to show options in the Tools Options dialog under a specified section.
 
 ## Hierarchy
 
