@@ -6,7 +6,9 @@ The philosophy of this wiki is to add as much information as possible, which is 
 
 Deprecated interfaces will not be listed.
 
-Look at [IOTAAdditionalFilesModuleCreator](IOTAAdditionalFilesModuleCreator), [IOTANotifier](https://github.com/Embarcadero/OTAPI-Docs/wiki/IOTANotifier) and [IOTADebuggerServices150](https://github.com/Embarcadero/OTAPI-Docs/wiki/IOTADebuggerServices150) for inspiration on how to add methods and properties.
+Look at [IOTAAdditionalFilesModuleCreator](IOTAAdditionalFilesModuleCreator), [IOTANotifier](https://github.com/Embarcadero/OTAPI-Docs/wiki/IOTANotifier) and [IOTADebuggerServices150](https://github.com/Embarcadero/OTAPI-Docs/wiki/IOTADebuggerServices150) for inspiration on how to add descriptions, methods and properties.
+
+Use [Obtaining Tools API Services](http://docwiki.embarcadero.com/RADStudio/en/Obtaining_Tools_API_Services) to get the description for the services. If it doesn't exist, write your own description.
 ***
 
 
