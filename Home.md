@@ -1,8 +1,10 @@
-### Note
+### Notes
 WORK IN PROGRESS.
-Most links are empty.
+Some links are empty.
 Please feel free to add or modify details.
 The philosophy of this wiki is to add as much information as possible, which is currently missing in the Open Tools API, and then add useful information which can help in developing any plugins into the RAD Studio IDE.
+
+Deprecated interfaces will not be listed.
 
 Look at [IOTAAdditionalFilesModuleCreator](IOTAAdditionalFilesModuleCreator), [IOTANotifier](https://github.com/Embarcadero/OTAPI-Docs/wiki/IOTANotifier) and [IOTADebuggerServices150](https://github.com/Embarcadero/OTAPI-Docs/wiki/IOTADebuggerServices150) for inspiration on how to add methods and properties.
 ***
@@ -11,7 +13,7 @@ Look at [IOTAAdditionalFilesModuleCreator](IOTAAdditionalFilesModuleCreator), [I
 The Open Tools API consists of the following units and can be accessed by adding the designide package to the 
 
 - requires clause of your package, 
-- or any of the following units to the uses clause of your DLL project or any of its units, and adding the designide package to be linked into your project.
+- or any of the following units to the uses clause of your DLL project and/or any of its units, and adding the designide package to be linked into your project.
 
 The units are: 
 
@@ -54,4 +56,4 @@ The units are:
 * [VirtIntf](VirtIntf)
 * [VisualizationServicesAPI](VisualizationServicesAPI)
 
-Collectively, these units form the Open Tools API (ToolsAPI, or OTAPI) and allows developers access to the IDE.
+Collectively, these units form the Open Tools API (ToolsAPI, or OTAPI) and allows developers access to the IDE and its internals.
