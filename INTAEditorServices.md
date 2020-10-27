@@ -1,6 +1,6 @@
 ## Description
 
-A description of INTAEditorServices.
+Provides access to the native edit windows.
 
 ## Hierarchy
 
@@ -18,6 +18,6 @@ Up to Parent: [IUnknown](IInterface)
 
 | Property | Description |
 | ------------- | ------------- |
-| EditWindowCount | Get the number of edit windows. |
-| EditWindowGet the Index'd edit window. | Get the Index'd edit window. |
-| TopEditWindow | Get the top edit window. |
+| EditWindowCount | Calls GetEditWindowCount. |
+| EditWindow| Calls GetEditWindow. |
+| TopEditWindow | Calls GetTopEditWindow. |
