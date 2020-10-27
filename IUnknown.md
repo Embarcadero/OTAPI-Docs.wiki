@@ -1,1 +1,0 @@
-IUnknown is an alias to [IInterface](IInterface).
